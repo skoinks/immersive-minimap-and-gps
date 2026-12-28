@@ -45,17 +45,21 @@ The GPS fits all of the game's trucks. A truck from a mod needs a place for it i
 **Needs the GPS**: the truck then has the map in the corner.
 
 1. Make a copy of the mod's `.pak`.
-2. In the truck's XML, find the `<Socket>` with `StuffDashboard` in its `Names`. That's where the bobblehead stands.
-3. Copy that line and paste it right below. In the copy, change `Names` to `SrGadget` and `Dir` to `(0.57; 0; 0.82)`, or add `Dir` if there's none. Leave `ParentFrame` as it is. It looks like this:
+2. In the truck's XML, find `StuffDashboard`. That's the bobblehead's place on the dash.
+3. Copy its whole block, from `<AddonSockets>` to `</AddonSockets>`, and paste it right below.
+4. In the copy, change `Names` to `SrGadget` and `Dir` to `(0.57; 0; 0.82)`. Add `Dir` if there's none, and leave `ParentFrame` as it is.
+5. Set `Offset`. The bobblehead's numbers are already a spot on the dash, so start from them and change the last one a little, or the two stand in each other. The numbers are metres: forward, up, and left from the middle of the truck.
+6. In the garage, buy the GPS under **GADGETS**.
 
-   ```xml
-   <Socket InCockpit="true" Names="SrGadget" Offset="(3.145; 1.825; 0.2)" Dir="(0.57; 0; 0.82)" UpDir="(0.25; 1; 0.085)" ParentFrame="BoneCabin_cdt" />
-   ```
+For example, a bobblehead at `(3.145; 1.825; -0.05)` gives:
 
-4. Move it with `Offset`, so it doesn't stand in the bobblehead. The numbers are metres: forward, up, and left from the middle of the truck.
-5. In the garage, buy the GPS under **GADGETS**.
+```xml
+<AddonSockets>
+  <Socket InCockpit="true" Names="SrGadget" Offset="(3.145; 1.825; 0.2)" Dir="(0.57; 0; 0.82)" UpDir="(0.25; 1; 0.085)" ParentFrame="BoneCabin_cdt" />
+</AddonSockets>
+```
 
-`Dir` turns the GPS, and `UpDir` tilts it with the dash. If the truck has no `StuffDashboard`, use another `<Socket>` with `InCockpit="true"`. An update of the truck's mod undoes the change.
+`Dir` turns the GPS, and `UpDir` tilts it with the dash. If the truck has no `StuffDashboard`, go by another `<Socket>` with `InCockpit="true"`. An update of the truck's mod undoes the change.
 
 ## Keys
 
@@ -132,7 +136,7 @@ To update, copy the new `scripts` folder over the old one.
 2. Close the game.
 3. Delete `scripts\srmods\minimap.srmod` and `scripts\sr_minimap.asi`. If you have no other Sideloader mods, delete `scripts\srloader.asi` too.
 
-Sell the GPS too before you switch the whole mod off in MODS: from the next start the game doesn't know it.
+If you can't sell the GPS first, it should still be safe to remove the mod: the truck loads without the GPS, and you lose what it cost. The same goes for switching the mod off in MODS.
 
 ## Known limits
 
