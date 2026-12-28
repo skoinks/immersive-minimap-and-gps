@@ -1,0 +1,133 @@
+# Immersive Minimap and GPS
+
+![Immersive Minimap and GPS](images/banner.png)
+
+A minimap for SnowRunner, in the corner of the screen and on a GPS in the cab. Your game files are not changed.
+
+![The GPS on the dash of a Scout 800 at night](images/gps_scout.jpg)
+
+- The garage sells the GPS for the inside of the cab. It fits all 120 trucks in the game, and the map is on its screen while the engine runs.
+- In the outside view the map is in the corner of the screen.
+- 3D or from above, with trees and buildings. It turns with your truck, or north stays up.
+- It uses the game's own map and its fog of war, so places you haven't found stay dark.
+- It shows trucks and trailers in their own shape and color, your route, the tracked task, garages, fuel, watchtowers, cargo and upgrades. Each can be turned off.
+- In co-op, the other players' names are over their trucks.
+
+## The GPS
+
+In the garage: **Customization**, the inside of the cab, **GADGETS**. It costs 2500.
+
+A truck without it has no minimap, unless you turn off **Needs the GPS** in MODS. Then every truck has the map in the corner.
+
+**Only want a minimap?** Turn off **GPS in the garage** in the main menu under MODS, and restart the game. There is then no GPS and no GADGETS, and every truck has the map in the corner of the screen, in the cab too. Sell the GPS you have first.
+
+## Keys
+
+| What | Keyboard |
+|---|---|
+| Show or hide the minimap | Home |
+| Zoom in | Page Up |
+| Zoom out | Page Down |
+| Reset the zoom | Insert |
+
+You can change them in MODS, for a controller too.
+
+## Settings
+
+They are under **MODS**, in the main menu or the in-game Settings. While you drive, open them from the pause menu to see each change on the minimap.
+
+| Setting | Default | What it does |
+|---|---|---|
+| GPS in the garage | On | Off: no GPS in the game, only the minimap. Can only be changed in the main menu, and takes a restart |
+| Needs the GPS | On | Only trucks with the GPS have the minimap |
+| View | 3D | From above or in 3D |
+| North up | Off | On: north stays at the top. Off: the map turns with your truck |
+| Zoom | 100 m | How much of the map is across the minimap when you start: 50 m to 1600 m, or the whole map |
+| Fog where you have been | Light | How dark the map is where you have been but no truck is now: Off, Light, Medium or Dark |
+| Trees and buildings | On | Shows trees, buildings, rocks and poles |
+| Minimap size | 100% | 50% to 150% |
+| Frame | Simple | Immersive: the case of the GPS. Simple: a thin border that takes less room |
+| Minimap X, Minimap Y | 1, 2 | Where the minimap is on the screen |
+| Your indicator | Truck | Your truck as an arrow or as a small model of it |
+| Arrow color | White | Seven colors |
+| Player indicator size, Icon size | 100% | 50% to 200% |
+| Trucks | Small trucks | The other trucks: Off, Icons or Small trucks |
+| Trailers | Small trailers | Off, Icons or Small trailers |
+| Player names, Player name size | On, 100% | The other players' names in co-op. Needs Trucks on |
+| Your route, Tasks, Garages and fuel, Watchtowers, Cargo stations, Cargo on the ground, Upgrades, Tunnels | On | What else the map shows |
+
+## Co-op
+
+Co-op is untested. With GPS in the garage on, everyone in the game needs this mod: a player with it and one without it probably can't join each other. With it off, that should work.
+
+## Requirements
+
+- SnowRunner on PC, Steam or Epic, the current version. With another version the mod stays off and says so.
+- [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`.
+
+Sideloader, the mod loader, is included.
+
+## Install
+
+1. Close the game.
+2. Download the zip from Releases.
+3. Copy its `scripts` folder into `SnowRunner\Sources\Bin`.
+4. Start the game. **MODS** in the main menu has the settings and the keys.
+
+It also installs through Spotter Launcher: add [Sideloader](https://github.com/skoinks/sideloader) there too. The `.modinfo.json` and `.banner.png` files in the zip are for it.
+
+On Linux or a Steam Deck, Proton doesn't load `dinput8.dll` by itself. In Steam, set the game's launch options to:
+
+```
+WINEDLLOVERRIDES="dinput8=n,b" %command%
+```
+
+To update, copy the new `scripts` folder over the old one.
+
+`srloader.asi` is the same file in all my mods, so replace the one you have. The newest version is always on the
+[Sideloader page](https://github.com/skoinks/sideloader/releases/latest).
+
+## Uninstall
+
+1. In the garage, take the GPS off every truck that has one, and sell it.
+2. Close the game.
+3. Delete `scripts\srmods\minimap.srmod` and `scripts\sr_minimap.asi`. If you have no other Sideloader mods, delete `scripts\srloader.asi` too.
+
+Sell the GPS too before you switch the whole mod off in MODS: from the next start the game doesn't know it.
+
+## Known limits
+
+- Maps from mods have no minimap.
+- The GPS doesn't fit trucks from mods. With Needs the GPS off, they have the map in the corner.
+- In the Jeep CJ7 Renegade, EarthRoamer LTi, Neo Falcon 2000 and Voron D-53233 you have to turn your head to see the GPS.
+
+## Languages
+
+The mod follows the game's language: English, Brazilian Portuguese, Chinese (Simplified and Traditional), Czech, French, German, Italian, Japanese, Korean, Polish and Spanish.
+
+The translations are made by AI, and corrections are welcome. The texts are in [translations](translations): open an issue here or leave a
+comment on mod.io with the better wording.
+
+## Problems
+
+- **No MODS entry in the main menu:** check that `dinput8.dll` is next to `SnowRunner.exe`, and `srloader.asi` is in
+  `Sources\Bin\scripts`.
+- **No minimap:** press Home once or twice. A line at the bottom of the screen says why there's none.
+- **The garage has no GADGETS:** check that `sr_minimap.asi` is in `Sources\Bin\scripts` too. If it is, `sr_minimap.log` says what went wrong.
+- **The minimap slows the game down:** turn off Trees and buildings.
+
+Report problems in Issues and attach `srloader.log` and `sr_minimap.log` from `Documents\My Games\SnowRunner`. If the GPS sits badly in a truck, tell me which truck.
+
+## My other mods
+
+- [Gauges Overhaul](https://github.com/skoinks/exterior-gauges): the truck's own dials in the outside view
+- [Weather Effects Overhaul](https://github.com/skoinks/weather-effects-overhaul): working wipers, and weather that changes by itself
+- [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul): real gear shifters
+- [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance): QoL and bugfix pack for SnowRunner
+- [Walk Around](https://github.com/skoinks/walk-around): get out of the truck and walk
+- [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
+- [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
+
+## Terms
+
+Free to use. Please don't reupload or modify it. The source code is not included.

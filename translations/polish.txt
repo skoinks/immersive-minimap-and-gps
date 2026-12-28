@@ -1,0 +1,550 @@
+Polish. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Można zmienić tylko w menu głównym, w sekcji MODY.
+
+[core 2]
+Press a key
+Naciśnij klawisz
+
+[core 3]
+or
+lub
+
+[core 4]
+D-pad up
+krzyżak w górę
+
+[core 5]
+D-pad down
+krzyżak w dół
+
+[core 6]
+D-pad left
+krzyżak w lewo
+
+[core 7]
+D-pad right
+krzyżak w prawo
+
+[core 8]
+left stick
+lewy drążek
+
+[core 9]
+right stick
+prawy drążek
+
+[core 10]
+Cross
+Krzyżyk
+
+[core 11]
+Circle
+Kółko
+
+[core 12]
+Square
+Kwadrat
+
+[core 13]
+Triangle
+Trójkąt
+
+[core 14]
+The same key is also {1}.
+Ten sam klawisz to także: {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+W lewo i w prawo wybierasz klawiaturę lub kontroler. Potem naciśnij, aby zmienić.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Klawiatura: naciśnij nowy klawisz. Esc zostawia stary. Delete przywraca pierwotny. Backspace usuwa przypisanie.
+
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Kierownica: wybierz stronę klawiatury i naciśnij przycisk na kierownicy. Klawisz nadal działa.
+
+[core 17]
+To change the controller button
+Aby zmienić przycisk kontrolera,
+
+[core 18]
+Press a button
+Naciśnij przycisk
+
+[core 19]
+Keyboard
+Klawiatura
+
+[core 20]
+Controller
+Kontroler
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Brak zainstalowanych modów. Umieść pliki .srmod w folderze scripts/srmods i uruchom grę ponownie.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+naciśnij nowy. Aby użyć dwóch naraz, przytrzymaj pierwszy i naciśnij drugi. Poczekaj, aby zostawić stary. W tym wierszu przytrzymaj w lewo, aby przywrócić pierwotny, lub w prawo, aby usunąć przypisanie.
+
+[core 23]
+The same controller button is also {1}.
+Ten sam przycisk kontrolera to także: {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Działa tylko poza pojazdem, więc może to być przycisk, który podczas jazdy robi coś innego.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Pojedynczy przycisk przestaje podczas jazdy robić to, do czego używa go gra.
+
+[core 26]
+Can't use {1}
+Nie można użyć: {1}
+
+[core 27]
+{1} had an error and is off until you load again
+{1}: wystąpił błąd, wyłączono do następnego wczytania gry
+
+[core 49]
+Wheel button {1}
+Przycisk kierownicy {1}
+
+[core 28]
+type
+wpisz
+
+[core 29]
+delete
+usuń
+
+[core 30]
+space
+spacja
+
+[core 31]
+capital
+wielka litera
+
+[core 32]
+done
+gotowe
+
+[core 33]
+cancel
+anuluj
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Robi to Next Gen Gameplay, gdy jego obsługa jest włączona.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Nie działa przy włączonej opcji „Obsługa Next Gen Gameplay”.
+
+[core 36]
+Needs Clutch on.
+Wymaga opcji „Sprzęgło”.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+Wymaga opcji „Sprzęgło” lub „Obsługa Next Gen Gameplay”.
+
+[core 38]
+Needs Stall in high gears on.
+Wymaga opcji „Gaśnięcie na wysokich biegach”.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Przy wyłączonej opcji „Sprzęgło” pedały zawsze uruchamiają silnik.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Przy włączonej opcji „Obsługa Next Gen Gameplay” pedały zawsze uruchamiają silnik.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Nie działa z układem biegów „Automatyczny”.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Z układem biegów „Automatyczny” i opcją „Obsługa Next Gen Gameplay” pedały zawsze uruchamiają silnik.
+
+[core 43]
+Needs Money shift damage on.
+Wymaga opcji „Uszkodzenia od złej redukcji”.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Nie działa przy włączonej opcji „Cofanie hamulcem”.
+
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+Robi to Gauges Overhaul. Jego opcja „Poprawka zegarów w kabinie” jest włączona.
+
+[core 51]
+Needs Mud on the windshield on.
+Wymaga opcji „Błoto na szybie”.
+
+[core 52]
+Needs Washer fluid on.
+Wymaga opcji „Płyn do spryskiwacza”.
+
+[core 55]
+Not used with Automatic wipers on.
+Nieużywane przy włączonej opcji Automatyczne wycieraczki.
+
+[core 53]
+Needs Finer rain and snow on.
+Wymaga opcji „Drobniejszy deszcz i śnieg”.
+
+[core 54]
+Only used with Weather on As the map has it.
+Działa tylko, gdy „Pogoda” jest ustawiona na „Taka jak na mapie”.
+
+[core 56]
+Only used while your truck is shown as an arrow.
+Działa tylko wtedy, gdy twoja ciężarówka jest pokazana jako strzałka.
+
+[core 57]
+Needs GPS in the garage on.
+Opcja GPS w garażu musi być włączona.
+
+[minimap 1]
+Immersive Minimap and GPS
+Immersive Minimap and GPS
+
+[minimap 2]
+The game's map in the corner of the screen while you drive, and on a GPS in the cab. The garage sells the GPS, under GADGETS. The map shows trucks, trailers, places, your route and the tracked task. It works on the game's own maps, not on maps from mods.
+Mapa z gry w rogu ekranu podczas jazdy oraz na GPS w kabinie. Garaż sprzedaje GPS w sekcji GADŻETY. Mapa pokazuje pojazdy, przyczepy, miejsca, twoją trasę i śledzone zadanie. Działa na mapach z gry, a nie na mapach z modów.
+
+[minimap 78]
+GPS in the garage
+GPS w garażu
+
+[minimap 79]
+The garage sells a GPS for the cab, under GADGETS. When off, there is no GPS or GADGETS, and every truck has the minimap on the screen, in the cab too. Sell the GPS you have before you turn this off. Takes a restart to change.
+Garaż sprzedaje GPS do kabiny w sekcji GADŻETY. Wyłączone: nie ma GPS ani sekcji GADŻETY, a każdy pojazd ma minimapę na ekranie, także w kabinie. Przed wyłączeniem sprzedaj posiadane GPS. Zmiana wymaga ponownego uruchomienia gry.
+
+[minimap 3]
+Needs the GPS
+Wymaga GPS
+
+[minimap 4]
+Shows the minimap only on trucks with the GPS, which the garage sells under GADGETS. It fits all of the game's trucks. When off, every truck has the minimap.
+Pokazuje minimapę tylko w pojazdach z GPS, który garaż sprzedaje w sekcji GADŻETY. Pasuje do wszystkich pojazdów z gry. Wyłączone: każdy pojazd ma minimapę.
+
+[minimap 5]
+View
+Widok
+
+[minimap 6]
+Shows the minimap from above or in 3D. A key shows and hides it.
+Pokazuje minimapę z góry lub w 3D. Klawisz pokazuje ją i ukrywa.
+
+[minimap 7]
+North up
+Północ u góry
+
+[minimap 8]
+Keeps north at the top of the minimap. When off, the minimap turns with your truck.
+Północ jest zawsze u góry minimapy. Wyłączone: minimapa obraca się razem z pojazdem.
+
+[minimap 9]
+Whole map
+Cała mapa
+
+[minimap 10]
+Zoom
+Zoom
+
+[minimap 11]
+How much of the map is across the minimap when you start, and after the reset zoom key.
+Jaki fragment mapy mieści się na szerokość minimapy na początku i po użyciu klawisza resetowania zoomu.
+
+[minimap 12]
+Light
+Słabe
+
+[minimap 13]
+Medium
+Średnio
+
+[minimap 14]
+Dark
+Ciemna
+
+[minimap 15]
+Fog where you have been
+Mgła tam, gdzie już byłeś
+
+[minimap 16]
+How dark the minimap is where you have been but no truck is now. Places you haven't found stay dark.
+Jak ciemna jest minimapa tam, gdzie już byłeś, ale teraz nie ma żadnego pojazdu. Nieodkryte miejsca pozostają ciemne.
+
+[minimap 17]
+Trees and buildings
+Drzewa i budynki
+
+[minimap 18]
+Shows trees, buildings, rocks and poles on the minimap.
+Pokazuje na minimapie drzewa, budynki, skały i słupy.
+
+[minimap 19]
+Minimap size
+Rozmiar minimapy
+
+[minimap 20]
+How big the minimap is on the screen.
+Jak duża jest minimapa na ekranie.
+
+[minimap 80]
+Immersive
+Immersyjna
+
+[minimap 81]
+Simple
+Prosta
+
+[minimap 82]
+Frame
+Ramka
+
+[minimap 83]
+What is around the minimap: the case of the GPS, or a thin border that takes less room.
+Co otacza minimapę: obudowa GPS albo cienka ramka, która zajmuje mniej miejsca.
+
+[minimap 21]
+Minimap X
+Minimapa X
+
+[minimap 22]
+How far across the screen the minimap is: 0 is the left edge and 100 is the right.
+Położenie minimapy w poziomie: 0 to lewa krawędź ekranu, a 100 to prawa.
+
+[minimap 23]
+Minimap Y
+Minimapa Y
+
+[minimap 24]
+How far down the screen the minimap is: 0 is the top and 100 is the bottom.
+Położenie minimapy w pionie: 0 to góra ekranu, a 100 to dół.
+
+[minimap 25]
+Arrow
+Strzałka
+
+[minimap 26]
+Truck
+Pojazd
+
+[minimap 27]
+Your indicator
+Twój znacznik
+
+[minimap 28]
+Shows your truck as an arrow or as a small model of it.
+Pokazuje twój pojazd jako strzałkę lub jako jego mały model.
+
+[minimap 29]
+White
+Biały
+
+[minimap 30]
+Yellow
+Żółty
+
+[minimap 31]
+Orange
+Pomarańczowy
+
+[minimap 32]
+Red
+Czerwony
+
+[minimap 33]
+Green
+Zielony
+
+[minimap 34]
+Blue
+Niebieski
+
+[minimap 35]
+Purple
+Fioletowy
+
+[minimap 36]
+Arrow color
+Kolor strzałki
+
+[minimap 37]
+The color of your truck's arrow.
+Kolor strzałki twojego pojazdu.
+
+[minimap 38]
+Player indicator size
+Rozmiar znacznika gracza
+
+[minimap 39]
+How big your arrow or small truck is on the minimap.
+Jak duża jest na minimapie twoja strzałka lub twój mały pojazd.
+
+[minimap 40]
+Icon size
+Rozmiar ikon
+
+[minimap 41]
+How big the icons and the other small trucks are on the minimap.
+Jak duże są na minimapie ikony i pozostałe małe pojazdy.
+
+[minimap 42]
+Icons
+Ikony
+
+[minimap 43]
+Small trucks
+Małe pojazdy
+
+[minimap 44]
+Trucks
+Pojazdy
+
+[minimap 45]
+Shows the other trucks on the map, as icons or as small models.
+Pokazuje inne pojazdy na mapie, jako ikony lub małe modele.
+
+[minimap 46]
+Small trailers
+Małe przyczepy
+
+[minimap 47]
+Trailers
+Przyczepy
+
+[minimap 48]
+Shows trailers, as icons or as small models. The one behind your truck is left out.
+Pokazuje przyczepy, jako ikony lub małe modele. Przyczepa za twoim pojazdem jest pomijana.
+
+[minimap 49]
+Player names
+Nazwy graczy
+
+[minimap 50]
+Shows the other players' names over the trucks they're in. Needs Trucks on.
+Pokazuje nazwy innych graczy nad pojazdami, w których są. Opcja Pojazdy musi być włączona.
+
+[minimap 51]
+Player name size
+Rozmiar nazw graczy
+
+[minimap 52]
+How big the other players' names are on the minimap.
+Jak duże są na minimapie nazwy innych graczy.
+
+[minimap 53]
+Your route
+Twoja trasa
+
+[minimap 54]
+Shows the waypoints you placed on the map and the way between them.
+Pokazuje punkty umieszczone przez ciebie na mapie i drogę między nimi.
+
+[minimap 55]
+Tasks
+Zadania
+
+[minimap 56]
+Shows the tracked task and the places where tasks start.
+Pokazuje śledzone zadanie i miejsca, w których zaczynają się zadania.
+
+[minimap 57]
+Garages and fuel
+Garaże i paliwo
+
+[minimap 58]
+Shows garages, fuel stations, trailer stores and places for repairs.
+Pokazuje garaże, stacje paliw, sklepy z przyczepami i miejsca napraw.
+
+[minimap 59]
+Watchtowers
+Wieże obserwacyjne
+
+[minimap 60]
+Shows watchtowers you haven't used yet.
+Pokazuje wieże obserwacyjne, których jeszcze nie użyto.
+
+[minimap 61]
+Cargo stations
+Stacje załadunkowe
+
+[minimap 62]
+Shows warehouses, factories and other places with cargo.
+Pokazuje magazyny, fabryki i inne miejsca z ładunkiem.
+
+[minimap 63]
+Cargo on the ground
+Ładunek na ziemi
+
+[minimap 64]
+Shows cargo that lies on the map.
+Pokazuje ładunek leżący na mapie.
+
+[minimap 65]
+Upgrades
+Modyfikacje
+
+[minimap 66]
+Shows upgrades you haven't picked up yet.
+Pokazuje modyfikacje, których jeszcze nie zebrano.
+
+[minimap 67]
+Tunnels
+Tunele
+
+[minimap 68]
+Shows the ways to other maps.
+Pokazuje przejazdy na inne mapy.
+
+[minimap 69]
+This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
+Ten pojazd nie ma GPS. Kup go w garażu w sekcji GADŻETY albo wyłącz w opcjach Wymaga GPS.
+
+[minimap 70]
+Minimap is off: sr_minimap.asi is missing or didn't start. See sr_minimap.log
+Minimapa nie działa: brakuje sr_minimap.asi lub plik się nie uruchomił. Zobacz sr_minimap.log
+
+[minimap 71]
+Minimap has no picture of this map.
+Minimapa nie ma obrazu tej mapy.
+
+[minimap 72]
+GADGETS
+GADŻETY
+
+[minimap 73]
+Shows the minimap on its screen in the cab.
+Pokazuje minimapę na swoim ekranie w kabinie.
+
+[minimap 74]
+Minimap: show or hide
+Minimapa: pokaż lub ukryj
+
+[minimap 75]
+Minimap: zoom in
+Minimapa: przybliż
+
+[minimap 76]
+Minimap: zoom out
+Minimapa: oddal
+
+[minimap 77]
+Minimap: reset zoom
+Minimapa: resetuj zoom

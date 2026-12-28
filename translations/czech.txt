@@ -1,0 +1,550 @@
+Czech. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Lze změnit pouze v hlavní nabídce v části MODY.
+
+[core 2]
+Press a key
+Stiskni klávesu
+
+[core 3]
+or
+nebo
+
+[core 4]
+D-pad up
+D-pad nahoru
+
+[core 5]
+D-pad down
+D-pad dolů
+
+[core 6]
+D-pad left
+D-pad doleva
+
+[core 7]
+D-pad right
+D-pad doprava
+
+[core 8]
+left stick
+levá páčka
+
+[core 9]
+right stick
+pravá páčka
+
+[core 10]
+Cross
+Křížek
+
+[core 11]
+Circle
+Kolečko
+
+[core 12]
+Square
+Čtverec
+
+[core 13]
+Triangle
+Trojúhelník
+
+[core 14]
+The same key is also {1}.
+Stejná klávesa je také: {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+Doleva a doprava vybereš klávesnici nebo ovladač. Stisknutím pak změníš.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Klávesnice: stiskni novou klávesu. Esc ponechá starou. Delete vrátí původní. Backspace nenechá žádnou.
+
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Volant: vyber stranu klávesnice a stiskni tlačítko na volantu. Klávesa funguje dál.
+
+[core 17]
+To change the controller button
+Chceš-li změnit tlačítko ovladače,
+
+[core 18]
+Press a button
+Stiskni tlačítko
+
+[core 19]
+Keyboard
+Klávesnice
+
+[core 20]
+Controller
+Ovladač
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Nejsou nainstalované žádné mody. Vlož soubory .srmod do složky scripts/srmods a restartuj hru.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+stiskni nové. Pro dvě najednou podrž první a stiskni druhé. Počkej, chceš-li ponechat staré. Na tomto řádku podrž doleva pro původní nebo doprava pro žádné.
+
+[core 23]
+The same controller button is also {1}.
+Stejné tlačítko ovladače je také: {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Funguje jen mimo auto, takže to může být tlačítko, které při jízdě dělá něco jiného.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Samostatné tlačítko přestane při jízdě dělat to, k čemu ho používá hra.
+
+[core 26]
+Can't use {1}
+Nelze použít: {1}
+
+[core 27]
+{1} had an error and is off until you load again
+{1}: došlo k chybě, vypnuto do dalšího načtení
+
+[core 49]
+Wheel button {1}
+Tlačítko volantu {1}
+
+[core 28]
+type
+napsat
+
+[core 29]
+delete
+smazat
+
+[core 30]
+space
+mezera
+
+[core 31]
+capital
+velké písmeno
+
+[core 32]
+done
+hotovo
+
+[core 33]
+cancel
+zrušit
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Tohle dělá Next Gen Gameplay, když je jeho podpora zapnutá.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Nepoužívá se při zapnuté volbě „Podpora Next Gen Gameplay“.
+
+[core 36]
+Needs Clutch on.
+Vyžaduje volbu „Spojka“.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+Vyžaduje volbu „Spojka“ nebo „Podpora Next Gen Gameplay“.
+
+[core 38]
+Needs Stall in high gears on.
+Vyžaduje volbu „Zhasínání na vysoký stupeň“.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Při vypnuté volbě „Spojka“ pedály vždy nastartují motor.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Při zapnuté volbě „Podpora Next Gen Gameplay“ pedály vždy nastartují motor.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Nepoužívá se se schématem řazení „Automatické“.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Se schématem řazení „Automatické“ a volbou „Podpora Next Gen Gameplay“ pedály vždy nastartují motor.
+
+[core 43]
+Needs Money shift damage on.
+Vyžaduje volbu „Poškození špatným podřazením“.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Nepoužívá se při zapnuté volbě „Couvání brzdou“.
+
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+Dělá to Gauges Overhaul. Jeho volba „Oprava budíků v kabině“ je zapnutá.
+
+[core 51]
+Needs Mud on the windshield on.
+Vyžaduje volbu „Bláto na skle“.
+
+[core 52]
+Needs Washer fluid on.
+Vyžaduje volbu „Kapalina do ostřikovače“.
+
+[core 55]
+Not used with Automatic wipers on.
+Nepoužívá se, když je zapnutá volba Automatické stěrače.
+
+[core 53]
+Needs Finer rain and snow on.
+Vyžaduje volbu „Jemnější déšť a sníh“.
+
+[core 54]
+Only used with Weather on As the map has it.
+Používá se jen s volbou „Počasí“ nastavenou na „Podle mapy“.
+
+[core 56]
+Only used while your truck is shown as an arrow.
+Používá se jen tehdy, když je váš vůz zobrazen jako šipka.
+
+[core 57]
+Needs GPS in the garage on.
+Volba GPS v garáži musí být zapnutá.
+
+[minimap 1]
+Immersive Minimap and GPS
+Immersive Minimap and GPS
+
+[minimap 2]
+The game's map in the corner of the screen while you drive, and on a GPS in the cab. The garage sells the GPS, under GADGETS. The map shows trucks, trailers, places, your route and the tracked task. It works on the game's own maps, not on maps from mods.
+Herní mapa v rohu obrazovky během jízdy a na GPS v kabině. GPS prodává garáž v části DOPLŇKY. Mapa ukazuje auta, přívěsy, místa, tvou trasu a sledovaný úkol. Funguje na mapách ze hry, ne na mapách z modů.
+
+[minimap 78]
+GPS in the garage
+GPS v garáži
+
+[minimap 79]
+The garage sells a GPS for the cab, under GADGETS. When off, there is no GPS or GADGETS, and every truck has the minimap on the screen, in the cab too. Sell the GPS you have before you turn this off. Takes a restart to change.
+Garáž prodává GPS do kabiny v části DOPLŇKY. Vypnuto: GPS ani DOPLŇKY ve hře nejsou a každé auto má minimapu na obrazovce, i v kabině. Než to vypneš, prodej GPS, které máš. Změna se projeví po restartu.
+
+[minimap 3]
+Needs the GPS
+Vyžaduje GPS
+
+[minimap 4]
+Shows the minimap only on trucks with the GPS, which the garage sells under GADGETS. It fits all of the game's trucks. When off, every truck has the minimap.
+Ukáže minimapu jen v autech s GPS, kterou garáž prodává v části DOPLŇKY. Pasuje do všech aut ze hry. Vypnuto: minimapu má každé auto.
+
+[minimap 5]
+View
+Pohled
+
+[minimap 6]
+Shows the minimap from above or in 3D. A key shows and hides it.
+Ukáže minimapu shora nebo ve 3D. Klávesa ji zobrazí a skryje.
+
+[minimap 7]
+North up
+Sever nahoře
+
+[minimap 8]
+Keeps north at the top of the minimap. When off, the minimap turns with your truck.
+Sever je na minimapě vždy nahoře. Vypnuto: minimapa se otáčí s autem.
+
+[minimap 9]
+Whole map
+Celá mapa
+
+[minimap 10]
+Zoom
+Přiblížení
+
+[minimap 11]
+How much of the map is across the minimap when you start, and after the reset zoom key.
+Jak velký kus mapy se vejde na šířku minimapy na začátku a po klávese pro obnovení přiblížení.
+
+[minimap 12]
+Light
+Slabé
+
+[minimap 13]
+Medium
+Středně
+
+[minimap 14]
+Dark
+Tmavá
+
+[minimap 15]
+Fog where you have been
+Mlha tam, kde už jsi byl
+
+[minimap 16]
+How dark the minimap is where you have been but no truck is now. Places you haven't found stay dark.
+Jak tmavá je minimapa tam, kde už jsi byl, ale teď tam žádné auto není. Neobjevená místa zůstávají tmavá.
+
+[minimap 17]
+Trees and buildings
+Stromy a budovy
+
+[minimap 18]
+Shows trees, buildings, rocks and poles on the minimap.
+Ukáže na minimapě stromy, budovy, skály a sloupy.
+
+[minimap 19]
+Minimap size
+Velikost minimapy
+
+[minimap 20]
+How big the minimap is on the screen.
+Jak velká je minimapa na obrazovce.
+
+[minimap 80]
+Immersive
+Realistický
+
+[minimap 81]
+Simple
+Jednoduchý
+
+[minimap 82]
+Frame
+Rámeček
+
+[minimap 83]
+What is around the minimap: the case of the GPS, or a thin border that takes less room.
+Co je kolem minimapy: pouzdro GPS, nebo tenký okraj, který zabere méně místa.
+
+[minimap 21]
+Minimap X
+Minimapa X
+
+[minimap 22]
+How far across the screen the minimap is: 0 is the left edge and 100 is the right.
+Vodorovná poloha minimapy: 0 je levý okraj obrazovky a 100 pravý.
+
+[minimap 23]
+Minimap Y
+Minimapa Y
+
+[minimap 24]
+How far down the screen the minimap is: 0 is the top and 100 is the bottom.
+Svislá poloha minimapy: 0 je horní okraj obrazovky a 100 dolní.
+
+[minimap 25]
+Arrow
+Šipka
+
+[minimap 26]
+Truck
+Auto
+
+[minimap 27]
+Your indicator
+Tvoje značka
+
+[minimap 28]
+Shows your truck as an arrow or as a small model of it.
+Ukáže tvoje auto jako šipku nebo jako jeho malý model.
+
+[minimap 29]
+White
+Bílá
+
+[minimap 30]
+Yellow
+Žlutá
+
+[minimap 31]
+Orange
+Oranžová
+
+[minimap 32]
+Red
+Červená
+
+[minimap 33]
+Green
+Zelená
+
+[minimap 34]
+Blue
+Modrá
+
+[minimap 35]
+Purple
+Fialová
+
+[minimap 36]
+Arrow color
+Barva šipky
+
+[minimap 37]
+The color of your truck's arrow.
+Barva šipky tvého auta.
+
+[minimap 38]
+Player indicator size
+Velikost značky hráče
+
+[minimap 39]
+How big your arrow or small truck is on the minimap.
+Jak velká je na minimapě tvoje šipka nebo malé auto.
+
+[minimap 40]
+Icon size
+Velikost ikon
+
+[minimap 41]
+How big the icons and the other small trucks are on the minimap.
+Jak velké jsou na minimapě ikony a ostatní malá auta.
+
+[minimap 42]
+Icons
+Ikony
+
+[minimap 43]
+Small trucks
+Malá auta
+
+[minimap 44]
+Trucks
+Auta
+
+[minimap 45]
+Shows the other trucks on the map, as icons or as small models.
+Ukáže ostatní auta na mapě, jako ikony nebo jako malé modely.
+
+[minimap 46]
+Small trailers
+Malé přívěsy
+
+[minimap 47]
+Trailers
+Přívěsy
+
+[minimap 48]
+Shows trailers, as icons or as small models. The one behind your truck is left out.
+Ukáže přívěsy, jako ikony nebo jako malé modely. Přívěs za tvým autem se vynechá.
+
+[minimap 49]
+Player names
+Jména hráčů
+
+[minimap 50]
+Shows the other players' names over the trucks they're in. Needs Trucks on.
+Ukáže jména ostatních hráčů nad auty, ve kterých jsou. Volba Auta musí být zapnutá.
+
+[minimap 51]
+Player name size
+Velikost jmen hráčů
+
+[minimap 52]
+How big the other players' names are on the minimap.
+Jak velká jsou na minimapě jména ostatních hráčů.
+
+[minimap 53]
+Your route
+Tvoje trasa
+
+[minimap 54]
+Shows the waypoints you placed on the map and the way between them.
+Ukáže body, které máš na mapě, a cestu mezi nimi.
+
+[minimap 55]
+Tasks
+Úkoly
+
+[minimap 56]
+Shows the tracked task and the places where tasks start.
+Ukáže sledovaný úkol a místa, kde úkoly začínají.
+
+[minimap 57]
+Garages and fuel
+Garáže a palivo
+
+[minimap 58]
+Shows garages, fuel stations, trailer stores and places for repairs.
+Ukáže garáže, čerpací stanice, prodeje přívěsů a místa pro opravy.
+
+[minimap 59]
+Watchtowers
+Vyhlídkové věže
+
+[minimap 60]
+Shows watchtowers you haven't used yet.
+Ukáže vyhlídkové věže, které ještě nejsou použité.
+
+[minimap 61]
+Cargo stations
+Nákladní stanice
+
+[minimap 62]
+Shows warehouses, factories and other places with cargo.
+Ukáže skladiště, továrny a další místa s nákladem.
+
+[minimap 63]
+Cargo on the ground
+Náklad na zemi
+
+[minimap 64]
+Shows cargo that lies on the map.
+Ukáže náklad, který leží na mapě.
+
+[minimap 65]
+Upgrades
+Vylepšení
+
+[minimap 66]
+Shows upgrades you haven't picked up yet.
+Ukáže vylepšení, která ještě nejsou sebraná.
+
+[minimap 67]
+Tunnels
+Tunely
+
+[minimap 68]
+Shows the ways to other maps.
+Ukáže cesty na jiné mapy.
+
+[minimap 69]
+This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
+Toto auto nemá GPS. Kup ji v garáži v části DOPLŇKY nebo vypni v možnostech Vyžaduje GPS.
+
+[minimap 70]
+Minimap is off: sr_minimap.asi is missing or didn't start. See sr_minimap.log
+Minimapa je vypnutá: soubor sr_minimap.asi chybí nebo se nespustil. Viz sr_minimap.log
+
+[minimap 71]
+Minimap has no picture of this map.
+Minimapa nemá obrázek této mapy.
+
+[minimap 72]
+GADGETS
+DOPLŇKY
+
+[minimap 73]
+Shows the minimap on its screen in the cab.
+Ukáže minimapu na své obrazovce v kabině.
+
+[minimap 74]
+Minimap: show or hide
+Minimapa: zobrazit nebo skrýt
+
+[minimap 75]
+Minimap: zoom in
+Minimapa: přiblížit
+
+[minimap 76]
+Minimap: zoom out
+Minimapa: oddálit
+
+[minimap 77]
+Minimap: reset zoom
+Minimapa: obnovit přiblížení

@@ -1,0 +1,550 @@
+Japanese. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+メインメニューの「MOD」でのみ変更できます。
+
+[core 2]
+Press a key
+キーを押す
+
+[core 3]
+or
+または
+
+[core 4]
+D-pad up
+十字キー上
+
+[core 5]
+D-pad down
+十字キー下
+
+[core 6]
+D-pad left
+十字キー左
+
+[core 7]
+D-pad right
+十字キー右
+
+[core 8]
+left stick
+左スティック
+
+[core 9]
+right stick
+右スティック
+
+[core 10]
+Cross
+×ボタン
+
+[core 11]
+Circle
+○ボタン
+
+[core 12]
+Square
+□ボタン
+
+[core 13]
+Triangle
+△ボタン
+
+[core 14]
+The same key is also {1}.
+同じキーが「{1}」にも使われています。
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+左右でキーボードかコントローラーを選び、押して変更します。
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+キーボード: 新しいキーを押します。Escで変更をやめ、Deleteで初期設定に戻し、Backspaceで割り当てなしにします。
+
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+ハンドル: キーボード側を選び、ハンドルのボタンを押します。キーもそのまま使えます。
+
+[core 17]
+To change the controller button
+コントローラーのボタンの変更:
+
+[core 18]
+Press a button
+ボタンを押す
+
+[core 19]
+Keyboard
+キーボード
+
+[core 20]
+Controller
+コントローラー
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Modがありません。.srmodファイルをscripts/srmodsフォルダーに入れて、ゲームを再起動してください。
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+新しいボタンを押します。2つ同時の場合は、1つ目を押したまま2つ目を押します。何も押さずに待つと元のままです。この行で左を長押しすると初期設定に戻り、右を長押しすると割り当てなしになります。
+
+[core 23]
+The same controller button is also {1}.
+同じコントローラーのボタンが「{1}」にも使われています。
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+トラックの外でのみ働くので、運転中に別の操作をするボタンも使えます。
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+単独のボタンを割り当てると、運転中はそのボタンの本来の操作ができなくなります。
+
+[core 26]
+Can't use {1}
+{1}は使えません
+
+[core 27]
+{1} had an error and is off until you load again
+「{1}」でエラーが発生したため、次のロードまでオフになります
+
+[core 49]
+Wheel button {1}
+ハンドルボタン{1}
+
+[core 28]
+type
+入力
+
+[core 29]
+delete
+削除
+
+[core 30]
+space
+スペース
+
+[core 31]
+capital
+大文字
+
+[core 32]
+done
+完了
+
+[core 33]
+cancel
+キャンセル
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+対応がオンの間は、Next Gen Gameplayがこれを行います。
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+「Next Gen Gameplay対応」がオンの間は使われません。
+
+[core 36]
+Needs Clutch on.
+「クラッチ」をオンにする必要があります。
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+「クラッチ」か「Next Gen Gameplay対応」をオンにする必要があります。
+
+[core 38]
+Needs Stall in high gears on.
+「高いギアでのエンスト」をオンにする必要があります。
+
+[core 39]
+The pedals always start the engine with Clutch off.
+「クラッチ」がオフの間は、常にペダルでエンジンがかかります。
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+「Next Gen Gameplay対応」がオンの間は、常にペダルでエンジンがかかります。
+
+[core 41]
+Not used with the Automatic shift pattern.
+シフトパターンが「オートマチック」のときは使われません。
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+シフトパターンが「オートマチック」で「Next Gen Gameplay対応」がオンの間は、常にペダルでエンジンがかかります。
+
+[core 43]
+Needs Money shift damage on.
+「オーバーレブのダメージ」をオンにする必要があります。
+
+[core 44]
+Not used with Hold brake to reverse on.
+「ブレーキ長押しでバック」がオンの間は使われません。
+
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+これはGauges Overhaulが行います。そちらの「運転席メーターの修正」がオンです。
+
+[core 51]
+Needs Mud on the windshield on.
+「フロントガラスの泥」をオンにする必要があります。
+
+[core 52]
+Needs Washer fluid on.
+「ウォッシャー液」をオンにする必要があります。
+
+[core 55]
+Not used with Automatic wipers on.
+自動ワイパーがオンのときは使われません。
+
+[core 53]
+Needs Finer rain and snow on.
+「細かい雨と雪」をオンにする必要があります。
+
+[core 54]
+Only used with Weather on As the map has it.
+「天気」が「マップのまま」のときだけ使われます。
+
+[core 56]
+Only used while your truck is shown as an arrow.
+自分のトラックが矢印で表示されているときだけ使われます。
+
+[core 57]
+Needs GPS in the garage on.
+「ガレージのGPS」をオンにする必要があります。
+
+[minimap 1]
+Immersive Minimap and GPS
+Immersive Minimap and GPS
+
+[minimap 2]
+The game's map in the corner of the screen while you drive, and on a GPS in the cab. The garage sells the GPS, under GADGETS. The map shows trucks, trailers, places, your route and the tracked task. It works on the game's own maps, not on maps from mods.
+運転中、画面の隅とキャブ内のGPSにゲームのマップを表示します。GPSはガレージの「ガジェット」で購入できます。マップにはトラック、トレーラー、施設、ルート、追跡中のタスクが表示されます。ゲーム本来のマップで使えます。Modのマップには対応していません。
+
+[minimap 78]
+GPS in the garage
+ガレージのGPS
+
+[minimap 79]
+The garage sells a GPS for the cab, under GADGETS. When off, there is no GPS or GADGETS, and every truck has the minimap on the screen, in the cab too. Sell the GPS you have before you turn this off. Takes a restart to change.
+ガレージの「ガジェット」でキャブ用のGPSを販売します。オフの場合はGPSも「ガジェット」もなくなり、すべてのトラックで、キャブの中でも画面にミニマップを表示します。オフにする前に、持っているGPSを売却してください。変更には再起動が必要です。
+
+[minimap 3]
+Needs the GPS
+GPSが必要
+
+[minimap 4]
+Shows the minimap only on trucks with the GPS, which the garage sells under GADGETS. It fits all of the game's trucks. When off, every truck has the minimap.
+GPSを付けたトラックでのみミニマップを表示します。GPSはガレージの「ガジェット」で購入でき、ゲームのすべてのトラックに付けられます。オフの場合は、すべてのトラックで表示します。
+
+[minimap 5]
+View
+表示方法
+
+[minimap 6]
+Shows the minimap from above or in 3D. A key shows and hides it.
+ミニマップを真上から、または3Dで表示します。キーで表示と非表示を切り替えます。
+
+[minimap 7]
+North up
+北を上に固定
+
+[minimap 8]
+Keeps north at the top of the minimap. When off, the minimap turns with your truck.
+ミニマップの上を常に北にします。オフの場合は、トラックの向きに合わせて回転します。
+
+[minimap 9]
+Whole map
+マップ全体
+
+[minimap 10]
+Zoom
+ズーム
+
+[minimap 11]
+How much of the map is across the minimap when you start, and after the reset zoom key.
+開始時と、ズームをリセットするキーを押した後に、ミニマップの横幅に表示する範囲です。
+
+[minimap 12]
+Light
+弱
+
+[minimap 13]
+Medium
+普通
+
+[minimap 14]
+Dark
+暗い
+
+[minimap 15]
+Fog where you have been
+訪れた場所の霧
+
+[minimap 16]
+How dark the minimap is where you have been but no truck is now. Places you haven't found stay dark.
+訪れたことがあり、今はトラックがいない場所の暗さです。未発見の場所は暗いままです。
+
+[minimap 17]
+Trees and buildings
+木と建物
+
+[minimap 18]
+Shows trees, buildings, rocks and poles on the minimap.
+ミニマップに木、建物、岩、柱を表示します。
+
+[minimap 19]
+Minimap size
+ミニマップのサイズ
+
+[minimap 20]
+How big the minimap is on the screen.
+画面上のミニマップの大きさです。
+
+[minimap 80]
+Immersive
+リアル
+
+[minimap 81]
+Simple
+シンプル
+
+[minimap 82]
+Frame
+フレーム
+
+[minimap 83]
+What is around the minimap: the case of the GPS, or a thin border that takes less room.
+ミニマップの周りの枠です。GPSの本体、または場所を取らない細い枠から選べます。
+
+[minimap 21]
+Minimap X
+ミニマップX
+
+[minimap 22]
+How far across the screen the minimap is: 0 is the left edge and 100 is the right.
+ミニマップの横の位置です。0は画面の左端、100は右端です。
+
+[minimap 23]
+Minimap Y
+ミニマップY
+
+[minimap 24]
+How far down the screen the minimap is: 0 is the top and 100 is the bottom.
+ミニマップの縦の位置です。0は画面の上端、100は下端です。
+
+[minimap 25]
+Arrow
+矢印
+
+[minimap 26]
+Truck
+トラック
+
+[minimap 27]
+Your indicator
+自分のマーク
+
+[minimap 28]
+Shows your truck as an arrow or as a small model of it.
+自分のトラックを矢印または小さなモデルで表示します。
+
+[minimap 29]
+White
+白
+
+[minimap 30]
+Yellow
+黄
+
+[minimap 31]
+Orange
+オレンジ
+
+[minimap 32]
+Red
+赤
+
+[minimap 33]
+Green
+緑
+
+[minimap 34]
+Blue
+青
+
+[minimap 35]
+Purple
+紫
+
+[minimap 36]
+Arrow color
+矢印の色
+
+[minimap 37]
+The color of your truck's arrow.
+自分のトラックを示す矢印の色です。
+
+[minimap 38]
+Player indicator size
+自分のマークのサイズ
+
+[minimap 39]
+How big your arrow or small truck is on the minimap.
+ミニマップ上の自分の矢印または小さなトラックの大きさです。
+
+[minimap 40]
+Icon size
+アイコンのサイズ
+
+[minimap 41]
+How big the icons and the other small trucks are on the minimap.
+ミニマップ上のアイコンと、ほかの小さなトラックの大きさです。
+
+[minimap 42]
+Icons
+アイコン
+
+[minimap 43]
+Small trucks
+小さなトラック
+
+[minimap 44]
+Trucks
+ほかのトラック
+
+[minimap 45]
+Shows the other trucks on the map, as icons or as small models.
+マップ上のほかのトラックを、アイコンまたは小さなモデルで表示します。
+
+[minimap 46]
+Small trailers
+小さなトレーラー
+
+[minimap 47]
+Trailers
+トレーラー
+
+[minimap 48]
+Shows trailers, as icons or as small models. The one behind your truck is left out.
+トレーラーをアイコンまたは小さなモデルで表示します。自分のトラックがけん引中のものは表示しません。
+
+[minimap 49]
+Player names
+プレイヤー名
+
+[minimap 50]
+Shows the other players' names over the trucks they're in. Needs Trucks on.
+ほかのプレイヤーの名前を、乗っているトラックの上に表示します。「ほかのトラック」をオンにする必要があります。
+
+[minimap 51]
+Player name size
+プレイヤー名のサイズ
+
+[minimap 52]
+How big the other players' names are on the minimap.
+ミニマップ上のほかのプレイヤーの名前の大きさです。
+
+[minimap 53]
+Your route
+自分のルート
+
+[minimap 54]
+Shows the waypoints you placed on the map and the way between them.
+マップに置いた目印と、その間の道のりを表示します。
+
+[minimap 55]
+Tasks
+タスク
+
+[minimap 56]
+Shows the tracked task and the places where tasks start.
+追跡中のタスクと、タスクの開始場所を表示します。
+
+[minimap 57]
+Garages and fuel
+ガレージと燃料
+
+[minimap 58]
+Shows garages, fuel stations, trailer stores and places for repairs.
+ガレージ、燃料ステーション、トレーラーストア、修理できる場所を表示します。
+
+[minimap 59]
+Watchtowers
+監視塔
+
+[minimap 60]
+Shows watchtowers you haven't used yet.
+まだ使っていない監視塔を表示します。
+
+[minimap 61]
+Cargo stations
+貨物ステーション
+
+[minimap 62]
+Shows warehouses, factories and other places with cargo.
+倉庫、工場など、貨物のある場所を表示します。
+
+[minimap 63]
+Cargo on the ground
+地面の貨物
+
+[minimap 64]
+Shows cargo that lies on the map.
+マップ上に置かれている貨物を表示します。
+
+[minimap 65]
+Upgrades
+アップグレード
+
+[minimap 66]
+Shows upgrades you haven't picked up yet.
+まだ回収していないアップグレードを表示します。
+
+[minimap 67]
+Tunnels
+トンネル
+
+[minimap 68]
+Shows the ways to other maps.
+ほかのマップへの道を表示します。
+
+[minimap 69]
+This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
+このトラックにはGPSがありません。ガレージの「ガジェット」で購入するか、設定の「GPSが必要」をオフにしてください。
+
+[minimap 70]
+Minimap is off: sr_minimap.asi is missing or didn't start. See sr_minimap.log
+ミニマップはオフです。sr_minimap.asiがないか、起動していません。sr_minimap.logを確認してください
+
+[minimap 71]
+Minimap has no picture of this map.
+このマップの画像がありません。
+
+[minimap 72]
+GADGETS
+ガジェット
+
+[minimap 73]
+Shows the minimap on its screen in the cab.
+キャブ内の画面にミニマップを表示します。
+
+[minimap 74]
+Minimap: show or hide
+ミニマップ：表示/非表示
+
+[minimap 75]
+Minimap: zoom in
+ミニマップ：ズームイン
+
+[minimap 76]
+Minimap: zoom out
+ミニマップ：ズームアウト
+
+[minimap 77]
+Minimap: reset zoom
+ミニマップ：ズームをリセット

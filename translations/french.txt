@@ -1,0 +1,550 @@
+French. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+Modifiable uniquement dans le menu principal, sous MODS.
+
+[core 2]
+Press a key
+Pressez une touche
+
+[core 3]
+or
+ou
+
+[core 4]
+D-pad up
+flèche haut
+
+[core 5]
+D-pad down
+flèche bas
+
+[core 6]
+D-pad left
+flèche gauche
+
+[core 7]
+D-pad right
+flèche droite
+
+[core 8]
+left stick
+stick gauche
+
+[core 9]
+right stick
+stick droit
+
+[core 10]
+Cross
+Croix
+
+[core 11]
+Circle
+Rond
+
+[core 12]
+Square
+Carré
+
+[core 13]
+Triangle
+Triangle
+
+[core 14]
+The same key is also {1}.
+La même touche sert aussi à : {1}.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+Gauche et droite choisissent le clavier ou la manette. Appuyez ensuite pour modifier.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+Clavier : appuyez sur la nouvelle touche. Esc garde l'ancienne. Delete remet celle d'origine. Backspace n'en laisse aucune.
+
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+Volant : choisissez le côté clavier et appuyez sur un bouton du volant. La touche du clavier marche toujours.
+
+[core 17]
+To change the controller button
+Pour changer le bouton de la manette,
+
+[core 18]
+Press a button
+Pressez un bouton
+
+[core 19]
+Keyboard
+Clavier
+
+[core 20]
+Controller
+Manette
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+Aucun mod installé. Placez des fichiers .srmod dans le dossier scripts/srmods et redémarrez le jeu.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+appuyez sur le nouveau. Pour en combiner deux, maintenez le premier et appuyez sur le second. Attendez pour garder l'ancien. Sur cette ligne, maintenez gauche pour celui d'origine ou droite pour aucun.
+
+[core 23]
+The same controller button is also {1}.
+Le même bouton de manette sert aussi à : {1}.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+Il ne sert qu'hors du camion : ce peut donc être un bouton qui fait autre chose quand vous conduisez.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+Un bouton seul perd sa fonction du jeu pendant que vous conduisez.
+
+[core 26]
+Can't use {1}
+{1} inutilisable
+
+[core 27]
+{1} had an error and is off until you load again
+{1} : erreur, désactivé jusqu'au prochain chargement
+
+[core 49]
+Wheel button {1}
+Bouton {1} du volant
+
+[core 28]
+type
+écrire
+
+[core 29]
+delete
+effacer
+
+[core 30]
+space
+espace
+
+[core 31]
+capital
+majuscule
+
+[core 32]
+done
+terminé
+
+[core 33]
+cancel
+annuler
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+Next Gen Gameplay s'en charge tant que sa compatibilité est activée.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+Sans effet quand « Compatibilité Next Gen Gameplay » est activé.
+
+[core 36]
+Needs Clutch on.
+« Embrayage » doit être activé.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+« Embrayage » ou « Compatibilité Next Gen Gameplay » doit être activé.
+
+[core 38]
+Needs Stall in high gears on.
+« Calage sur rapports longs » doit être activé.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+Quand « Embrayage » est désactivé, les pédales démarrent toujours le moteur.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+Quand « Compatibilité Next Gen Gameplay » est activé, les pédales démarrent toujours le moteur.
+
+[core 41]
+Not used with the Automatic shift pattern.
+Sans effet avec la grille de vitesses « Automatique ».
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+Avec la grille de vitesses « Automatique » et « Compatibilité Next Gen Gameplay », les pédales démarrent toujours le moteur.
+
+[core 43]
+Needs Money shift damage on.
+« Dégâts de surrégime » doit être activé.
+
+[core 44]
+Not used with Hold brake to reverse on.
+Sans effet quand « Maintenir frein pour reculer » est activé.
+
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+Gauges Overhaul s'en charge. Sa propre option « Correctif cadrans cabine » est activée.
+
+[core 51]
+Needs Mud on the windshield on.
+« Boue sur le pare-brise » doit être activé.
+
+[core 52]
+Needs Washer fluid on.
+« Lave-glace » doit être activé.
+
+[core 55]
+Not used with Automatic wipers on.
+Non utilisé quand Essuie-glaces automatiques est activé.
+
+[core 53]
+Needs Finer rain and snow on.
+« Pluie et neige plus fines » doit être activé.
+
+[core 54]
+Only used with Weather on As the map has it.
+Ne sert que si « Météo » est sur « Celle de la carte ».
+
+[core 56]
+Only used while your truck is shown as an arrow.
+Ne sert que si votre camion est affiché comme une flèche.
+
+[core 57]
+Needs GPS in the garage on.
+L'option GPS au garage doit être activée.
+
+[minimap 1]
+Immersive Minimap and GPS
+Immersive Minimap and GPS
+
+[minimap 2]
+The game's map in the corner of the screen while you drive, and on a GPS in the cab. The garage sells the GPS, under GADGETS. The map shows trucks, trailers, places, your route and the tracked task. It works on the game's own maps, not on maps from mods.
+La carte du jeu dans le coin de l'écran pendant que vous conduisez, et sur un GPS en cabine. Le garage vend le GPS, sous GADGETS. La carte montre les camions, les remorques, les lieux, votre itinéraire et la tâche suivie. Fonctionne sur les cartes du jeu, pas sur celles des mods.
+
+[minimap 78]
+GPS in the garage
+GPS au garage
+
+[minimap 79]
+The garage sells a GPS for the cab, under GADGETS. When off, there is no GPS or GADGETS, and every truck has the minimap on the screen, in the cab too. Sell the GPS you have before you turn this off. Takes a restart to change.
+Le garage vend un GPS pour la cabine, sous GADGETS. Désactivé : il n'y a ni GPS ni GADGETS, et tous les camions ont la minicarte à l'écran, en cabine aussi. Vendez vos GPS avant de désactiver cette option. Prend effet après un redémarrage.
+
+[minimap 3]
+Needs the GPS
+Nécessite le GPS
+
+[minimap 4]
+Shows the minimap only on trucks with the GPS, which the garage sells under GADGETS. It fits all of the game's trucks. When off, every truck has the minimap.
+Affiche la minicarte seulement dans les camions équipés du GPS, que le garage vend sous GADGETS. Il convient à tous les camions du jeu. Désactivé : tous les camions ont la minicarte.
+
+[minimap 5]
+View
+Vue
+
+[minimap 6]
+Shows the minimap from above or in 3D. A key shows and hides it.
+Affiche la minicarte vue de dessus ou en 3D. Une touche l'affiche et la masque.
+
+[minimap 7]
+North up
+Nord en haut
+
+[minimap 8]
+Keeps north at the top of the minimap. When off, the minimap turns with your truck.
+Garde le nord en haut de la minicarte. Désactivé : la minicarte tourne avec votre camion.
+
+[minimap 9]
+Whole map
+Carte entière
+
+[minimap 10]
+Zoom
+Zoom
+
+[minimap 11]
+How much of the map is across the minimap when you start, and after the reset zoom key.
+La largeur de carte visible sur la minicarte au départ et après la touche de réinitialisation du zoom.
+
+[minimap 12]
+Light
+Légère
+
+[minimap 13]
+Medium
+Moyenne
+
+[minimap 14]
+Dark
+Sombre
+
+[minimap 15]
+Fog where you have been
+Brouillard là où vous êtes déjà allé
+
+[minimap 16]
+How dark the minimap is where you have been but no truck is now. Places you haven't found stay dark.
+À quel point la minicarte est sombre là où vous êtes allé mais où aucun camion ne se trouve. Les lieux que vous n'avez pas découverts restent sombres.
+
+[minimap 17]
+Trees and buildings
+Arbres et bâtiments
+
+[minimap 18]
+Shows trees, buildings, rocks and poles on the minimap.
+Affiche les arbres, les bâtiments, les rochers et les poteaux sur la minicarte.
+
+[minimap 19]
+Minimap size
+Taille de la minicarte
+
+[minimap 20]
+How big the minimap is on the screen.
+La taille de la minicarte à l'écran.
+
+[minimap 80]
+Immersive
+Immersif
+
+[minimap 81]
+Simple
+Simple
+
+[minimap 82]
+Frame
+Cadre
+
+[minimap 83]
+What is around the minimap: the case of the GPS, or a thin border that takes less room.
+Ce qui entoure la minicarte : le boîtier du GPS, ou une bordure fine qui prend moins de place.
+
+[minimap 21]
+Minimap X
+Minicarte X
+
+[minimap 22]
+How far across the screen the minimap is: 0 is the left edge and 100 is the right.
+La position horizontale de la minicarte à l'écran : 0 est le bord gauche et 100 le bord droit.
+
+[minimap 23]
+Minimap Y
+Minicarte Y
+
+[minimap 24]
+How far down the screen the minimap is: 0 is the top and 100 is the bottom.
+La position verticale de la minicarte à l'écran : 0 est le haut et 100 le bas.
+
+[minimap 25]
+Arrow
+Flèche
+
+[minimap 26]
+Truck
+Camion
+
+[minimap 27]
+Your indicator
+Votre indicateur
+
+[minimap 28]
+Shows your truck as an arrow or as a small model of it.
+Affiche votre camion sous forme de flèche ou de petit modèle.
+
+[minimap 29]
+White
+Blanc
+
+[minimap 30]
+Yellow
+Jaune
+
+[minimap 31]
+Orange
+Orange
+
+[minimap 32]
+Red
+Rouge
+
+[minimap 33]
+Green
+Vert
+
+[minimap 34]
+Blue
+Bleu
+
+[minimap 35]
+Purple
+Violet
+
+[minimap 36]
+Arrow color
+Couleur de la flèche
+
+[minimap 37]
+The color of your truck's arrow.
+La couleur de la flèche de votre camion.
+
+[minimap 38]
+Player indicator size
+Taille de l'indicateur du joueur
+
+[minimap 39]
+How big your arrow or small truck is on the minimap.
+La taille de votre flèche ou de votre petit camion sur la minicarte.
+
+[minimap 40]
+Icon size
+Taille des icônes
+
+[minimap 41]
+How big the icons and the other small trucks are on the minimap.
+La taille des icônes et des autres petits camions sur la minicarte.
+
+[minimap 42]
+Icons
+Icônes
+
+[minimap 43]
+Small trucks
+Petits camions
+
+[minimap 44]
+Trucks
+Camions
+
+[minimap 45]
+Shows the other trucks on the map, as icons or as small models.
+Affiche les autres camions de la carte, sous forme d'icônes ou de petits modèles.
+
+[minimap 46]
+Small trailers
+Petites remorques
+
+[minimap 47]
+Trailers
+Remorques
+
+[minimap 48]
+Shows trailers, as icons or as small models. The one behind your truck is left out.
+Affiche les remorques, sous forme d'icônes ou de petits modèles. Celle de votre camion n'apparaît pas.
+
+[minimap 49]
+Player names
+Noms des joueurs
+
+[minimap 50]
+Shows the other players' names over the trucks they're in. Needs Trucks on.
+Affiche les noms des autres joueurs au-dessus du camion où ils sont. L'option Camions doit être activée.
+
+[minimap 51]
+Player name size
+Taille des noms des joueurs
+
+[minimap 52]
+How big the other players' names are on the minimap.
+La taille des noms des autres joueurs sur la minicarte.
+
+[minimap 53]
+Your route
+Votre itinéraire
+
+[minimap 54]
+Shows the waypoints you placed on the map and the way between them.
+Affiche les points que vous avez placés sur la carte et le trajet entre eux.
+
+[minimap 55]
+Tasks
+Tâches
+
+[minimap 56]
+Shows the tracked task and the places where tasks start.
+Affiche la tâche suivie et les lieux où les tâches commencent.
+
+[minimap 57]
+Garages and fuel
+Garages et carburant
+
+[minimap 58]
+Shows garages, fuel stations, trailer stores and places for repairs.
+Affiche les garages, les stations-service, les magasins de remorques et les lieux de réparation.
+
+[minimap 59]
+Watchtowers
+Tours de guet
+
+[minimap 60]
+Shows watchtowers you haven't used yet.
+Affiche les tours de guet que vous n'avez pas encore utilisées.
+
+[minimap 61]
+Cargo stations
+Stations de chargement
+
+[minimap 62]
+Shows warehouses, factories and other places with cargo.
+Affiche les entrepôts, les usines et les autres lieux avec de la cargaison.
+
+[minimap 63]
+Cargo on the ground
+Cargaison au sol
+
+[minimap 64]
+Shows cargo that lies on the map.
+Affiche la cargaison posée au sol sur la carte.
+
+[minimap 65]
+Upgrades
+Améliorations
+
+[minimap 66]
+Shows upgrades you haven't picked up yet.
+Affiche les améliorations que vous n'avez pas encore ramassées.
+
+[minimap 67]
+Tunnels
+Tunnels
+
+[minimap 68]
+Shows the ways to other maps.
+Affiche les passages vers d'autres cartes.
+
+[minimap 69]
+This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
+Ce camion n'a pas de GPS. Achetez-en un au garage sous GADGETS, ou désactivez Nécessite le GPS dans les options.
+
+[minimap 70]
+Minimap is off: sr_minimap.asi is missing or didn't start. See sr_minimap.log
+La minicarte est désactivée : sr_minimap.asi est absent ou n'a pas démarré. Voir sr_minimap.log
+
+[minimap 71]
+Minimap has no picture of this map.
+La minicarte n'a pas d'image de cette carte.
+
+[minimap 72]
+GADGETS
+GADGETS
+
+[minimap 73]
+Shows the minimap on its screen in the cab.
+Affiche la minicarte sur son écran, dans la cabine.
+
+[minimap 74]
+Minimap: show or hide
+Minicarte : afficher ou masquer
+
+[minimap 75]
+Minimap: zoom in
+Minicarte : zoom avant
+
+[minimap 76]
+Minimap: zoom out
+Minicarte : zoom arrière
+
+[minimap 77]
+Minimap: reset zoom
+Minicarte : réinitialiser le zoom

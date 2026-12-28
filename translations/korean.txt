@@ -1,0 +1,550 @@
+Korean. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+메인 메뉴의 '모드'에서만 변경할 수 있습니다.
+
+[core 2]
+Press a key
+키를 누르세요
+
+[core 3]
+or
+또는
+
+[core 4]
+D-pad up
+방향 패드 위
+
+[core 5]
+D-pad down
+방향 패드 아래
+
+[core 6]
+D-pad left
+방향 패드 왼쪽
+
+[core 7]
+D-pad right
+방향 패드 오른쪽
+
+[core 8]
+left stick
+왼쪽 스틱
+
+[core 9]
+right stick
+오른쪽 스틱
+
+[core 10]
+Cross
+X 버튼
+
+[core 11]
+Circle
+동그라미 버튼
+
+[core 12]
+Square
+네모 버튼
+
+[core 13]
+Triangle
+세모 버튼
+
+[core 14]
+The same key is also {1}.
+같은 키가 '{1}'에도 사용됩니다.
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+왼쪽과 오른쪽으로 키보드나 컨트롤러를 고른 뒤 눌러서 변경합니다.
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+키보드: 새 키를 누르세요. Esc는 기존 키 유지, Delete는 기본값 복원, Backspace는 지정 해제입니다.
+
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+휠: 키보드 쪽을 고른 뒤 휠의 버튼을 누르세요. 키보드 키도 그대로 작동합니다.
+
+[core 17]
+To change the controller button
+컨트롤러 버튼 변경:
+
+[core 18]
+Press a button
+버튼을 누르세요
+
+[core 19]
+Keyboard
+키보드
+
+[core 20]
+Controller
+컨트롤러
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+설치된 모드가 없습니다. .srmod 파일을 scripts/srmods 폴더에 넣고 게임을 재시작하세요.
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+새 버튼을 누르세요. 두 개를 함께 쓰려면 첫 번째를 누른 채 두 번째를 누르세요. 기다리면 기존 버튼이 유지됩니다. 이 줄에서 왼쪽을 길게 누르면 기본값으로 돌아가고, 오른쪽을 길게 누르면 지정이 해제됩니다.
+
+[core 23]
+The same controller button is also {1}.
+같은 컨트롤러 버튼이 '{1}'에도 사용됩니다.
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+트럭 밖에서만 작동하므로 운전 중에 다른 기능을 하는 버튼도 쓸 수 있습니다.
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+버튼을 단독으로 지정하면 운전 중에는 그 버튼의 원래 기능이 작동하지 않습니다.
+
+[core 26]
+Can't use {1}
+사용할 수 없음: {1}
+
+[core 27]
+{1} had an error and is off until you load again
+'{1}'에 오류가 발생해 다시 불러올 때까지 꺼집니다
+
+[core 49]
+Wheel button {1}
+휠 버튼 {1}
+
+[core 28]
+type
+입력
+
+[core 29]
+delete
+지우기
+
+[core 30]
+space
+띄어쓰기
+
+[core 31]
+capital
+대문자
+
+[core 32]
+done
+완료
+
+[core 33]
+cancel
+취소
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+지원이 켜져 있는 동안에는 Next Gen Gameplay가 이 기능을 맡습니다.
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+'Next Gen Gameplay 지원'이 켜져 있으면 사용되지 않습니다.
+
+[core 36]
+Needs Clutch on.
+'클러치'를 켜야 합니다.
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+'클러치' 또는 'Next Gen Gameplay 지원'을 켜야 합니다.
+
+[core 38]
+Needs Stall in high gears on.
+'고단 기어에서 시동 꺼짐'을 켜야 합니다.
+
+[core 39]
+The pedals always start the engine with Clutch off.
+'클러치'가 꺼져 있으면 항상 페달로 시동이 걸립니다.
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+'Next Gen Gameplay 지원'이 켜져 있으면 항상 페달로 시동이 걸립니다.
+
+[core 41]
+Not used with the Automatic shift pattern.
+변속 패턴이 '자동'이면 사용되지 않습니다.
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+변속 패턴이 '자동'이고 'Next Gen Gameplay 지원'이 켜져 있으면 항상 페달로 시동이 걸립니다.
+
+[core 43]
+Needs Money shift damage on.
+'과회전 변속 손상'을 켜야 합니다.
+
+[core 44]
+Not used with Hold brake to reverse on.
+'브레이크를 길게 눌러 후진'이 켜져 있으면 사용되지 않습니다.
+
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+Gauges Overhaul가 이 기능을 합니다. 그쪽의 “운전석 계기 수정” 옵션이 켜져 있습니다.
+
+[core 51]
+Needs Mud on the windshield on.
+'앞유리의 진흙'을 켜야 합니다.
+
+[core 52]
+Needs Washer fluid on.
+'워셔액'을 켜야 합니다.
+
+[core 55]
+Not used with Automatic wipers on.
+자동 와이퍼가 켜져 있으면 사용되지 않습니다.
+
+[core 53]
+Needs Finer rain and snow on.
+'더 고운 비와 눈'을 켜야 합니다.
+
+[core 54]
+Only used with Weather on As the map has it.
+'날씨'가 '맵 그대로'일 때만 사용됩니다.
+
+[core 56]
+Only used while your truck is shown as an arrow.
+내 트럭이 화살표로 표시될 때만 사용됩니다.
+
+[core 57]
+Needs GPS in the garage on.
+'차고의 GPS'가 켜져 있어야 합니다.
+
+[minimap 1]
+Immersive Minimap and GPS
+Immersive Minimap and GPS
+
+[minimap 2]
+The game's map in the corner of the screen while you drive, and on a GPS in the cab. The garage sells the GPS, under GADGETS. The map shows trucks, trailers, places, your route and the tracked task. It works on the game's own maps, not on maps from mods.
+운전하는 동안 화면 구석과 운전석의 GPS에 게임 지도를 표시합니다. GPS는 차고의 '장비'에서 판매합니다. 지도에는 트럭, 트레일러, 장소, 경로, 추적 중인 임무가 표시됩니다. 게임 자체 지도에서 작동하며 모드 지도에서는 작동하지 않습니다.
+
+[minimap 78]
+GPS in the garage
+차고의 GPS
+
+[minimap 79]
+The garage sells a GPS for the cab, under GADGETS. When off, there is no GPS or GADGETS, and every truck has the minimap on the screen, in the cab too. Sell the GPS you have before you turn this off. Takes a restart to change.
+차고의 '장비'에서 운전석용 GPS를 판매합니다. 끄면 GPS와 '장비'가 없어지고, 모든 트럭에서 운전석 시점에서도 화면에 미니맵이 표시됩니다. 끄기 전에 가지고 있는 GPS를 판매하세요. 다시 시작해야 변경됩니다.
+
+[minimap 3]
+Needs the GPS
+GPS 필요
+
+[minimap 4]
+Shows the minimap only on trucks with the GPS, which the garage sells under GADGETS. It fits all of the game's trucks. When off, every truck has the minimap.
+GPS가 있는 트럭에서만 미니맵을 표시합니다. GPS는 차고의 '장비'에서 판매하며 게임의 모든 트럭에 맞습니다. 끄면 모든 트럭에 미니맵이 표시됩니다.
+
+[minimap 5]
+View
+보기
+
+[minimap 6]
+Shows the minimap from above or in 3D. A key shows and hides it.
+미니맵을 위에서 본 모습이나 3D로 표시합니다. 키로 표시하거나 숨깁니다.
+
+[minimap 7]
+North up
+북쪽을 위로
+
+[minimap 8]
+Keeps north at the top of the minimap. When off, the minimap turns with your truck.
+미니맵 위쪽을 항상 북쪽으로 유지합니다. 끄면 미니맵이 트럭과 함께 회전합니다.
+
+[minimap 9]
+Whole map
+전체 지도
+
+[minimap 10]
+Zoom
+확대/축소
+
+[minimap 11]
+How much of the map is across the minimap when you start, and after the reset zoom key.
+시작할 때와 확대/축소 초기화 키를 누른 뒤 미니맵 너비에 표시되는 지도 범위입니다.
+
+[minimap 12]
+Light
+약하게
+
+[minimap 13]
+Medium
+중간
+
+[minimap 14]
+Dark
+어둡게
+
+[minimap 15]
+Fog where you have been
+가 본 곳의 안개
+
+[minimap 16]
+How dark the minimap is where you have been but no truck is now. Places you haven't found stay dark.
+가 보았지만 지금은 트럭이 없는 곳이 미니맵에서 얼마나 어두운지 정합니다. 발견하지 않은 곳은 어두운 상태로 남습니다.
+
+[minimap 17]
+Trees and buildings
+나무와 건물
+
+[minimap 18]
+Shows trees, buildings, rocks and poles on the minimap.
+미니맵에 나무, 건물, 바위, 기둥을 표시합니다.
+
+[minimap 19]
+Minimap size
+미니맵 크기
+
+[minimap 20]
+How big the minimap is on the screen.
+화면에 표시되는 미니맵의 크기입니다.
+
+[minimap 80]
+Immersive
+몰입형
+
+[minimap 81]
+Simple
+단순형
+
+[minimap 82]
+Frame
+테두리
+
+[minimap 83]
+What is around the minimap: the case of the GPS, or a thin border that takes less room.
+미니맵을 둘러싼 테두리입니다. GPS 본체 또는 공간을 덜 차지하는 얇은 테두리입니다.
+
+[minimap 21]
+Minimap X
+미니맵 X
+
+[minimap 22]
+How far across the screen the minimap is: 0 is the left edge and 100 is the right.
+미니맵의 가로 위치입니다. 0은 화면 왼쪽 끝, 100은 오른쪽 끝입니다.
+
+[minimap 23]
+Minimap Y
+미니맵 Y
+
+[minimap 24]
+How far down the screen the minimap is: 0 is the top and 100 is the bottom.
+미니맵의 세로 위치입니다. 0은 화면 위쪽 끝, 100은 아래쪽 끝입니다.
+
+[minimap 25]
+Arrow
+화살표
+
+[minimap 26]
+Truck
+트럭
+
+[minimap 27]
+Your indicator
+내 표시
+
+[minimap 28]
+Shows your truck as an arrow or as a small model of it.
+내 트럭을 화살표나 작은 모델로 표시합니다.
+
+[minimap 29]
+White
+흰색
+
+[minimap 30]
+Yellow
+노란색
+
+[minimap 31]
+Orange
+주황색
+
+[minimap 32]
+Red
+빨간색
+
+[minimap 33]
+Green
+초록색
+
+[minimap 34]
+Blue
+파란색
+
+[minimap 35]
+Purple
+보라색
+
+[minimap 36]
+Arrow color
+화살표 색상
+
+[minimap 37]
+The color of your truck's arrow.
+내 트럭 화살표의 색상입니다.
+
+[minimap 38]
+Player indicator size
+플레이어 표시 크기
+
+[minimap 39]
+How big your arrow or small truck is on the minimap.
+미니맵에 표시되는 내 화살표나 작은 트럭의 크기입니다.
+
+[minimap 40]
+Icon size
+아이콘 크기
+
+[minimap 41]
+How big the icons and the other small trucks are on the minimap.
+미니맵에 표시되는 아이콘과 다른 작은 트럭의 크기입니다.
+
+[minimap 42]
+Icons
+아이콘
+
+[minimap 43]
+Small trucks
+작은 트럭
+
+[minimap 44]
+Trucks
+다른 트럭
+
+[minimap 45]
+Shows the other trucks on the map, as icons or as small models.
+지도에 있는 다른 트럭을 아이콘이나 작은 모델로 표시합니다.
+
+[minimap 46]
+Small trailers
+작은 트레일러
+
+[minimap 47]
+Trailers
+트레일러
+
+[minimap 48]
+Shows trailers, as icons or as small models. The one behind your truck is left out.
+트레일러를 아이콘이나 작은 모델로 표시합니다. 내 트럭 뒤의 트레일러는 표시하지 않습니다.
+
+[minimap 49]
+Player names
+플레이어 이름
+
+[minimap 50]
+Shows the other players' names over the trucks they're in. Needs Trucks on.
+다른 플레이어의 이름을 타고 있는 트럭 위에 표시합니다. '다른 트럭'이 켜져 있어야 합니다.
+
+[minimap 51]
+Player name size
+플레이어 이름 크기
+
+[minimap 52]
+How big the other players' names are on the minimap.
+미니맵에 표시되는 다른 플레이어 이름의 크기입니다.
+
+[minimap 53]
+Your route
+내 경로
+
+[minimap 54]
+Shows the waypoints you placed on the map and the way between them.
+지도에 표시한 경유지와 그 사이의 길을 표시합니다.
+
+[minimap 55]
+Tasks
+임무
+
+[minimap 56]
+Shows the tracked task and the places where tasks start.
+추적 중인 임무와 임무가 시작되는 장소를 표시합니다.
+
+[minimap 57]
+Garages and fuel
+차고와 연료
+
+[minimap 58]
+Shows garages, fuel stations, trailer stores and places for repairs.
+차고, 주유소, 트레일러 상점, 수리 장소를 표시합니다.
+
+[minimap 59]
+Watchtowers
+감시탑
+
+[minimap 60]
+Shows watchtowers you haven't used yet.
+아직 사용하지 않은 감시탑을 표시합니다.
+
+[minimap 61]
+Cargo stations
+화물 정거장
+
+[minimap 62]
+Shows warehouses, factories and other places with cargo.
+창고, 공장 등 화물이 있는 장소를 표시합니다.
+
+[minimap 63]
+Cargo on the ground
+땅 위의 화물
+
+[minimap 64]
+Shows cargo that lies on the map.
+지도에 놓여 있는 화물을 표시합니다.
+
+[minimap 65]
+Upgrades
+업그레이드
+
+[minimap 66]
+Shows upgrades you haven't picked up yet.
+아직 획득하지 않은 업그레이드를 표시합니다.
+
+[minimap 67]
+Tunnels
+터널
+
+[minimap 68]
+Shows the ways to other maps.
+다른 지도로 가는 길을 표시합니다.
+
+[minimap 69]
+This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
+이 트럭에는 GPS가 없습니다. 차고의 '장비'에서 구매하거나 옵션에서 'GPS 필요'를 끄세요.
+
+[minimap 70]
+Minimap is off: sr_minimap.asi is missing or didn't start. See sr_minimap.log
+미니맵이 꺼져 있습니다. sr_minimap.asi가 없거나 시작되지 않았습니다. sr_minimap.log를 확인하세요
+
+[minimap 71]
+Minimap has no picture of this map.
+이 지도의 이미지가 없습니다.
+
+[minimap 72]
+GADGETS
+장비
+
+[minimap 73]
+Shows the minimap on its screen in the cab.
+운전석의 화면에 미니맵을 표시합니다.
+
+[minimap 74]
+Minimap: show or hide
+미니맵: 표시 또는 숨기기
+
+[minimap 75]
+Minimap: zoom in
+미니맵: 확대
+
+[minimap 76]
+Minimap: zoom out
+미니맵: 축소
+
+[minimap 77]
+Minimap: reset zoom
+미니맵: 확대/축소 초기화

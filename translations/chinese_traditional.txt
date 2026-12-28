@@ -1,0 +1,550 @@
+Traditional Chinese. AI translated: corrections are welcome as an issue here or a comment on mod.io.
+Each text is in English first and then in translation. {1}, {2} and {3} are filled in by the mod.
+
+[core 1]
+Can only be changed in the main menu under MODS.
+只能在主選單的「模組」中變更。
+
+[core 2]
+Press a key
+請按一個按鍵
+
+[core 3]
+or
+或
+
+[core 4]
+D-pad up
+方向鍵上
+
+[core 5]
+D-pad down
+方向鍵下
+
+[core 6]
+D-pad left
+方向鍵左
+
+[core 7]
+D-pad right
+方向鍵右
+
+[core 8]
+left stick
+左搖桿
+
+[core 9]
+right stick
+右搖桿
+
+[core 10]
+Cross
+叉鈕
+
+[core 11]
+Circle
+圓圈鈕
+
+[core 12]
+Square
+方塊鈕
+
+[core 13]
+Triangle
+三角鈕
+
+[core 14]
+The same key is also {1}.
+此按鍵也用於「{1}」。
+
+[core 15]
+Left and right choose the keyboard or the controller. Then press to change it.
+用左右選擇鍵盤或控制器，然後按下進行變更。
+
+[core 16]
+Keyboard: press the new key. Esc keeps the old one. Delete puts the original back. Backspace leaves it without one.
+鍵盤：按下新按鍵。Esc保留原按鍵，Delete恢復預設，Backspace清除按鍵。
+
+[core 50]
+Steering wheel: choose the keyboard side and press a button on the wheel. The key keeps working too.
+方向盤：選擇鍵盤一側，然後按下方向盤上的按鈕。原按鍵仍然有效。
+
+[core 17]
+To change the controller button
+變更控制器按鈕：
+
+[core 18]
+Press a button
+請按一個按鈕
+
+[core 19]
+Keyboard
+鍵盤
+
+[core 20]
+Controller
+控制器
+
+[core 21]
+No mods installed. Put .srmod files in the scripts/srmods folder and restart the game.
+尚未安裝模組。請將.srmod檔案放入scripts/srmods資料夾，然後重新啟動遊戲。
+
+[core 22]
+press the new one. For two together hold the first and press the second. Wait to keep the old one. On this row hold left for the original or right for none.
+按下新按鈕。如需組合鍵，按住第一個再按第二個。不按則保留原按鈕。在此列按住左可恢復預設，按住右可清除按鈕。
+
+[core 23]
+The same controller button is also {1}.
+此控制器按鈕也用於「{1}」。
+
+[core 24]
+It only works outside the truck so it can be a button that does something else while you drive.
+只在卡車外有效，因此可以使用駕駛時另有用途的按鈕。
+
+[core 25]
+A button on its own stops doing what the game uses it for while you drive.
+單獨使用一個按鈕時，駕駛中該按鈕原有的遊戲功能會失效。
+
+[core 26]
+Can't use {1}
+無法使用{1}
+
+[core 27]
+{1} had an error and is off until you load again
+「{1}」發生錯誤，重新載入前將保持關閉
+
+[core 49]
+Wheel button {1}
+方向盤按鈕{1}
+
+[core 28]
+type
+輸入
+
+[core 29]
+delete
+刪除
+
+[core 30]
+space
+空格
+
+[core 31]
+capital
+大寫
+
+[core 32]
+done
+完成
+
+[core 33]
+cancel
+取消
+
+[core 34]
+Next Gen Gameplay does this while its support is on.
+支援開啟時，由Next Gen Gameplay負責此功能。
+
+[core 35]
+Not used with Next Gen Gameplay support on.
+「Next Gen Gameplay支援」開啟時不使用。
+
+[core 36]
+Needs Clutch on.
+需要開啟「離合器」。
+
+[core 37]
+Needs Clutch or Next Gen Gameplay support on.
+需要開啟「離合器」或「Next Gen Gameplay支援」。
+
+[core 38]
+Needs Stall in high gears on.
+需要開啟「高檔位熄火」。
+
+[core 39]
+The pedals always start the engine with Clutch off.
+「離合器」關閉時，踩踏板一律會發動引擎。
+
+[core 40]
+The pedals always start the engine with Next Gen Gameplay support on.
+「Next Gen Gameplay支援」開啟時，踩踏板一律會發動引擎。
+
+[core 41]
+Not used with the Automatic shift pattern.
+換檔配置為「自排」時不使用。
+
+[core 42]
+The pedals always start the engine with the Automatic shift pattern and Next Gen Gameplay support.
+換檔配置為「自排」且「Next Gen Gameplay支援」開啟時，踩踏板一律會發動引擎。
+
+[core 43]
+Needs Money shift damage on.
+需要開啟「錯檔超轉損壞」。
+
+[core 44]
+Not used with Hold brake to reverse on.
+「按住剎車倒車」開啟時不使用。
+
+[core 47]
+Gauges Overhaul does this. Its own Cab gauge fix is on.
+此功能由Gauges Overhaul提供，其「駕駛室儀表修正」選項已開啟。
+
+[core 51]
+Needs Mud on the windshield on.
+需要開啟「擋風玻璃上的泥漿」。
+
+[core 52]
+Needs Washer fluid on.
+需要開啟「雨刷水」。
+
+[core 55]
+Not used with Automatic wipers on.
+開啟自動雨刷時不使用。
+
+[core 53]
+Needs Finer rain and snow on.
+需要開啟「更細的雨雪」。
+
+[core 54]
+Only used with Weather on As the map has it.
+僅在「天氣」設為「依地圖原樣」時使用。
+
+[core 56]
+Only used while your truck is shown as an arrow.
+僅在您的卡車顯示為箭頭時使用。
+
+[core 57]
+Needs GPS in the garage on.
+需要開啟「車庫出售GPS」。
+
+[minimap 1]
+Immersive Minimap and GPS
+Immersive Minimap and GPS
+
+[minimap 2]
+The game's map in the corner of the screen while you drive, and on a GPS in the cab. The garage sells the GPS, under GADGETS. The map shows trucks, trailers, places, your route and the tracked task. It works on the game's own maps, not on maps from mods.
+駕駛時在螢幕角落和駕駛室內的GPS上顯示遊戲地圖。GPS在車庫的「小配件」中出售。地圖會顯示卡車、拖車、地點、你的路線和正在追蹤的任務。適用於遊戲原有的地圖，不適用於模組地圖。
+
+[minimap 78]
+GPS in the garage
+車庫出售GPS
+
+[minimap 79]
+The garage sells a GPS for the cab, under GADGETS. When off, there is no GPS or GADGETS, and every truck has the minimap on the screen, in the cab too. Sell the GPS you have before you turn this off. Takes a restart to change.
+車庫在「小配件」中出售駕駛室用的GPS。關閉後沒有GPS和「小配件」，所有卡車都在螢幕上顯示小地圖，駕駛室內也一樣。關閉前請先賣掉你擁有的GPS。變更需要重新啟動遊戲。
+
+[minimap 3]
+Needs the GPS
+需要GPS
+
+[minimap 4]
+Shows the minimap only on trucks with the GPS, which the garage sells under GADGETS. It fits all of the game's trucks. When off, every truck has the minimap.
+只在裝有GPS的卡車上顯示小地圖。GPS在車庫的「小配件」中出售，適用於遊戲中的所有卡車。關閉則所有卡車都有小地圖。
+
+[minimap 5]
+View
+檢視
+
+[minimap 6]
+Shows the minimap from above or in 3D. A key shows and hides it.
+以俯視或3D方式顯示小地圖。可用按鍵顯示或隱藏。
+
+[minimap 7]
+North up
+北方朝上
+
+[minimap 8]
+Keeps north at the top of the minimap. When off, the minimap turns with your truck.
+讓小地圖上方始終為北。關閉則小地圖隨卡車轉動。
+
+[minimap 9]
+Whole map
+整張地圖
+
+[minimap 10]
+Zoom
+縮放
+
+[minimap 11]
+How much of the map is across the minimap when you start, and after the reset zoom key.
+開始時以及按下重設縮放鍵後，小地圖橫向顯示的地圖範圍。
+
+[minimap 12]
+Light
+輕微
+
+[minimap 13]
+Medium
+中
+
+[minimap 14]
+Dark
+深
+
+[minimap 15]
+Fog where you have been
+已探索區域的迷霧
+
+[minimap 16]
+How dark the minimap is where you have been but no truck is now. Places you haven't found stay dark.
+你去過但現在沒有卡車的地方在小地圖上有多暗。未發現的地方始終是暗的。
+
+[minimap 17]
+Trees and buildings
+樹木和建築
+
+[minimap 18]
+Shows trees, buildings, rocks and poles on the minimap.
+在小地圖上顯示樹木、建築、岩石和桿子。
+
+[minimap 19]
+Minimap size
+小地圖大小
+
+[minimap 20]
+How big the minimap is on the screen.
+小地圖在螢幕上的大小。
+
+[minimap 80]
+Immersive
+沉浸式
+
+[minimap 81]
+Simple
+簡潔
+
+[minimap 82]
+Frame
+邊框
+
+[minimap 83]
+What is around the minimap: the case of the GPS, or a thin border that takes less room.
+小地圖周圍的邊框：GPS外殼，或佔用空間更小的細邊框。
+
+[minimap 21]
+Minimap X
+小地圖X
+
+[minimap 22]
+How far across the screen the minimap is: 0 is the left edge and 100 is the right.
+小地圖的水平位置：0為螢幕左邊緣，100為右邊緣。
+
+[minimap 23]
+Minimap Y
+小地圖Y
+
+[minimap 24]
+How far down the screen the minimap is: 0 is the top and 100 is the bottom.
+小地圖的垂直位置：0為螢幕頂端，100為底部。
+
+[minimap 25]
+Arrow
+箭頭
+
+[minimap 26]
+Truck
+卡車
+
+[minimap 27]
+Your indicator
+你的標記
+
+[minimap 28]
+Shows your truck as an arrow or as a small model of it.
+用箭頭或小模型顯示你的卡車。
+
+[minimap 29]
+White
+白色
+
+[minimap 30]
+Yellow
+黃色
+
+[minimap 31]
+Orange
+橙色
+
+[minimap 32]
+Red
+紅色
+
+[minimap 33]
+Green
+綠色
+
+[minimap 34]
+Blue
+藍色
+
+[minimap 35]
+Purple
+紫色
+
+[minimap 36]
+Arrow color
+箭頭顏色
+
+[minimap 37]
+The color of your truck's arrow.
+你的卡車箭頭的顏色。
+
+[minimap 38]
+Player indicator size
+玩家標記大小
+
+[minimap 39]
+How big your arrow or small truck is on the minimap.
+你的箭頭或小卡車在小地圖上的大小。
+
+[minimap 40]
+Icon size
+圖示大小
+
+[minimap 41]
+How big the icons and the other small trucks are on the minimap.
+圖示和其他小卡車在小地圖上的大小。
+
+[minimap 42]
+Icons
+圖示
+
+[minimap 43]
+Small trucks
+小卡車
+
+[minimap 44]
+Trucks
+其他卡車
+
+[minimap 45]
+Shows the other trucks on the map, as icons or as small models.
+用圖示或小模型顯示地圖上的其他卡車。
+
+[minimap 46]
+Small trailers
+小拖車
+
+[minimap 47]
+Trailers
+拖車
+
+[minimap 48]
+Shows trailers, as icons or as small models. The one behind your truck is left out.
+用圖示或小模型顯示拖車。你的卡車後面的拖車不顯示。
+
+[minimap 49]
+Player names
+玩家名稱
+
+[minimap 50]
+Shows the other players' names over the trucks they're in. Needs Trucks on.
+在其他玩家所在的卡車上方顯示他們的名稱。需要開啟「其他卡車」。
+
+[minimap 51]
+Player name size
+玩家名稱大小
+
+[minimap 52]
+How big the other players' names are on the minimap.
+其他玩家的名稱在小地圖上的大小。
+
+[minimap 53]
+Your route
+你的路線
+
+[minimap 54]
+Shows the waypoints you placed on the map and the way between them.
+顯示你在地圖上放置的路徑點以及它們之間的路線。
+
+[minimap 55]
+Tasks
+任務
+
+[minimap 56]
+Shows the tracked task and the places where tasks start.
+顯示正在追蹤的任務和任務的起始地點。
+
+[minimap 57]
+Garages and fuel
+車庫和燃油
+
+[minimap 58]
+Shows garages, fuel stations, trailer stores and places for repairs.
+顯示車庫、加油站、拖車商店和維修地點。
+
+[minimap 59]
+Watchtowers
+瞭望塔
+
+[minimap 60]
+Shows watchtowers you haven't used yet.
+顯示你還沒有使用過的瞭望塔。
+
+[minimap 61]
+Cargo stations
+貨運站
+
+[minimap 62]
+Shows warehouses, factories and other places with cargo.
+顯示倉庫、工廠和其他有貨物的地點。
+
+[minimap 63]
+Cargo on the ground
+地上的貨物
+
+[minimap 64]
+Shows cargo that lies on the map.
+顯示地圖上散落的貨物。
+
+[minimap 65]
+Upgrades
+升級配備
+
+[minimap 66]
+Shows upgrades you haven't picked up yet.
+顯示你還沒有拾取的升級配備。
+
+[minimap 67]
+Tunnels
+隧道
+
+[minimap 68]
+Shows the ways to other maps.
+顯示通往其他地圖的路。
+
+[minimap 69]
+This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
+這輛卡車沒有GPS。請在車庫的「小配件」中購買，或在選項中關閉「需要GPS」。
+
+[minimap 70]
+Minimap is off: sr_minimap.asi is missing or didn't start. See sr_minimap.log
+小地圖已關閉：缺少sr_minimap.asi或其未能啟動。請查看sr_minimap.log
+
+[minimap 71]
+Minimap has no picture of this map.
+小地圖沒有這張地圖的圖像。
+
+[minimap 72]
+GADGETS
+小配件
+
+[minimap 73]
+Shows the minimap on its screen in the cab.
+在駕駛室內的螢幕上顯示小地圖。
+
+[minimap 74]
+Minimap: show or hide
+小地圖：顯示或隱藏
+
+[minimap 75]
+Minimap: zoom in
+小地圖：放大
+
+[minimap 76]
+Minimap: zoom out
+小地圖：縮小
+
+[minimap 77]
+Minimap: reset zoom
+小地圖：重設縮放
