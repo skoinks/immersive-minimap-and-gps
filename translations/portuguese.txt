@@ -241,6 +241,14 @@ Precisa do GPS
 Shows the minimap only on trucks with the GPS, which the garage sells under GADGETS. It fits all of the game's trucks. When off, every truck has the minimap.
 Mostra o minimapa só em veículos com o GPS, que a garagem vende em ACESSÓRIOS. Serve em todos os veículos do jogo. Desativado: todos os veículos têm o minimapa.
 
+[minimap 84]
+Turns on with the engine
+Liga com o motor
+
+[minimap 85]
+The GPS and the minimap have a black screen until you start the engine. When off, they work with the engine off too.
+O GPS e o minimapa ficam com a tela preta até você ligar o motor. Desativado: também funcionam com o motor desligado.
+
 [minimap 5]
 View
 Visão

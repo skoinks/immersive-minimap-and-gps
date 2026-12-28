@@ -241,6 +241,14 @@ GPS 필요
 Shows the minimap only on trucks with the GPS, which the garage sells under GADGETS. It fits all of the game's trucks. When off, every truck has the minimap.
 GPS가 있는 트럭에서만 미니맵을 표시합니다. GPS는 차고의 '장비'에서 판매하며 게임의 모든 트럭에 맞습니다. 끄면 모든 트럭에 미니맵이 표시됩니다.
 
+[minimap 84]
+Turns on with the engine
+엔진과 함께 켜기
+
+[minimap 85]
+The GPS and the minimap have a black screen until you start the engine. When off, they work with the engine off too.
+엔진을 켤 때까지 GPS와 미니맵의 화면이 검게 표시됩니다. 끄면 엔진이 꺼져 있어도 작동합니다.
+
 [minimap 5]
 View
 보기

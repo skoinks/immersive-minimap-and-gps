@@ -241,6 +241,14 @@ Nécessite le GPS
 Shows the minimap only on trucks with the GPS, which the garage sells under GADGETS. It fits all of the game's trucks. When off, every truck has the minimap.
 Affiche la minicarte seulement dans les camions équipés du GPS, que le garage vend sous GADGETS. Il convient à tous les camions du jeu. Désactivé : tous les camions ont la minicarte.
 
+[minimap 84]
+Turns on with the engine
+S'allume avec le moteur
+
+[minimap 85]
+The GPS and the minimap have a black screen until you start the engine. When off, they work with the engine off too.
+Le GPS et la minicarte ont un écran noir jusqu'au démarrage du moteur. Désactivé : ils fonctionnent aussi moteur éteint.
+
 [minimap 5]
 View
 Vue

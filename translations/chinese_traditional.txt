@@ -241,6 +241,14 @@ Needs the GPS
 Shows the minimap only on trucks with the GPS, which the garage sells under GADGETS. It fits all of the game's trucks. When off, every truck has the minimap.
 只在裝有GPS的卡車上顯示小地圖。GPS在車庫的「小配件」中出售，適用於遊戲中的所有卡車。關閉則所有卡車都有小地圖。
 
+[minimap 84]
+Turns on with the engine
+隨引擎開啟
+
+[minimap 85]
+The GPS and the minimap have a black screen until you start the engine. When off, they work with the engine off too.
+啟動引擎之前，GPS和小地圖為黑屏。關閉後，引擎熄火時也能使用。
+
 [minimap 5]
 View
 檢視

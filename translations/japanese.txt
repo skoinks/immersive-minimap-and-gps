@@ -241,6 +241,14 @@ GPSが必要
 Shows the minimap only on trucks with the GPS, which the garage sells under GADGETS. It fits all of the game's trucks. When off, every truck has the minimap.
 GPSを付けたトラックでのみミニマップを表示します。GPSはガレージの「ガジェット」で購入でき、ゲームのすべてのトラックに付けられます。オフの場合は、すべてのトラックで表示します。
 
+[minimap 84]
+Turns on with the engine
+エンジンと連動
+
+[minimap 85]
+The GPS and the minimap have a black screen until you start the engine. When off, they work with the engine off too.
+エンジンをかけるまで、GPSとミニマップの画面は真っ暗です。オフの場合は、エンジンが止まっていても表示します。
+
 [minimap 5]
 View
 表示方法

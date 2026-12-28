@@ -4,20 +4,34 @@
 
 A minimap for SnowRunner, in the corner of the screen and on a GPS in the cab. Your game files are not changed.
 
-![The GPS on the dash of a Scout 800 at night](images/gps_scout.jpg)
+![Driving a Scout 800 with the GPS on the dash](images/gps_in_the_cab.gif)
 
-- The garage sells the GPS for the inside of the cab. It fits all 120 trucks in the game, and the map is on its screen while the engine runs.
+- The garage sells the GPS for the inside of the cab. It fits all 120 trucks in the game, and the map is on its screen.
 - In the outside view the map is in the corner of the screen.
 - 3D or from above, with trees and buildings. It turns with your truck, or north stays up.
 - It uses the game's own map and its fog of war, so places you haven't found stay dark.
 - It shows trucks and trailers in their own shape and color, your route, the tracked task, garages, fuel, watchtowers, cargo and upgrades. Each can be turned off.
 - In co-op, the other players' names are over their trucks.
 
+![The minimap in the outside view, zooming out and in](images/minimap_outside.gif)
+
+Your route is on the map:
+
+![Driving along route markers, which are on the minimap too](images/route_markers.gif)
+
+The game's own panels are drawn over it:
+
+![The panel with the truck's name is in front of the minimap](images/under_panels.jpg)
+
 ## The GPS
 
 In the garage: **Customization**, the inside of the cab, **GADGETS**. It costs 2500.
 
-A truck without it has no minimap, unless you turn off **Needs the GPS** in MODS. Then every truck has the map in the corner.
+![The GPS in the garage's shop](images/gps_shop.jpg)
+
+Each truck needs its own. A truck without it has no minimap, unless you turn off **Needs the GPS** in MODS. Then every truck has the map in the corner.
+
+![A Scout with the GPS and the minimap, then a truck without them](images/gps_per_truck.gif)
 
 **Only want a minimap?** Turn off **GPS in the garage** in the main menu under MODS, and restart the game. There is then no GPS and no GADGETS, and every truck has the map in the corner of the screen, in the cab too. Sell the GPS you have first.
 
@@ -36,6 +50,8 @@ You can change them in MODS, for a controller too.
 
 They are under **MODS**, in the main menu or the in-game Settings. While you drive, open them from the pause menu to see each change on the minimap.
 
+![Changing the settings, and the minimap changes with them](images/settings.gif)
+
 | Setting | Default | What it does |
 |---|---|---|
 | GPS in the garage | On | Off: no GPS in the game, only the minimap. Can only be changed in the main menu, and takes a restart |
@@ -46,6 +62,7 @@ They are under **MODS**, in the main menu or the in-game Settings. While you dri
 | Fog where you have been | Light | How dark the map is where you have been but no truck is now: Off, Light, Medium or Dark |
 | Trees and buildings | On | Shows trees, buildings, rocks and poles |
 | Minimap size | 100% | 50% to 150% |
+| Turns on with the engine | Off | On: the GPS and the minimap have a black screen until you start the engine |
 | Frame | Simple | Immersive: the case of the GPS. Simple: a thin border that takes less room |
 | Minimap X, Minimap Y | 1, 2 | Where the minimap is on the screen |
 | Your indicator | Truck | Your truck as an arrow or as a small model of it |

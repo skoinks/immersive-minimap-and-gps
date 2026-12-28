@@ -241,6 +241,14 @@ Vyžaduje GPS
 Shows the minimap only on trucks with the GPS, which the garage sells under GADGETS. It fits all of the game's trucks. When off, every truck has the minimap.
 Ukáže minimapu jen v autech s GPS, kterou garáž prodává v části DOPLŇKY. Pasuje do všech aut ze hry. Vypnuto: minimapu má každé auto.
 
+[minimap 84]
+Turns on with the engine
+Zapíná se s motorem
+
+[minimap 85]
+The GPS and the minimap have a black screen until you start the engine. When off, they work with the engine off too.
+GPS i minimapa mají černou obrazovku, dokud nenastartuješ motor. Vypnuto: fungují i s vypnutým motorem.
+
 [minimap 5]
 View
 Pohled
