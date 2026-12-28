@@ -29,6 +29,10 @@ In the garage: **Customization**, the inside of the cab, **GADGETS**. It costs 2
 
 ![The GPS in the garage's shop](images/gps_shop.jpg)
 
+![The GPS in a Navistar 5000-MV](images/gps_navistar.jpg)
+
+![The GPS in an ANK MK38](images/gps_ank_mk38.jpg)
+
 Each truck needs its own. A truck without it has no minimap, unless you turn off **Needs the GPS** in MODS. Then every truck has the map in the corner.
 
 ![A Scout with the GPS and the minimap, then a truck without them](images/gps_per_truck.gif)
