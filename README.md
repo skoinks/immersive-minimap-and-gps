@@ -39,6 +39,24 @@ Each truck needs its own. A truck without it has no minimap, unless you turn off
 
 **Only want a minimap?** Turn off **GPS in the garage** in the main menu under MODS, and restart the game. There is then no GPS and no GADGETS, and every truck has the map in the corner of the screen, in the cab too. Sell the GPS you have first.
 
+### Trucks from mods
+
+The GPS fits all of the game's trucks. A truck from a mod needs a place for it in its own XML file, in `classes/trucks` inside the mod's `.pak`. If you don't want to edit files, turn off
+**Needs the GPS**: the truck then has the map in the corner.
+
+1. Make a copy of the mod's `.pak`.
+2. In the truck's XML, find the `<Socket>` with `StuffDashboard` in its `Names`. That's where the bobblehead stands.
+3. Copy that line and paste it right below. In the copy, change `Names` to `SrGadget` and `Dir` to `(0.57; 0; 0.82)`, or add `Dir` if there's none. Leave `ParentFrame` as it is. It looks like this:
+
+   ```xml
+   <Socket InCockpit="true" Names="SrGadget" Offset="(3.145; 1.825; 0.2)" Dir="(0.57; 0; 0.82)" UpDir="(0.25; 1; 0.085)" ParentFrame="BoneCabin_cdt" />
+   ```
+
+4. Move it with `Offset`, so it doesn't stand in the bobblehead. The numbers are metres: forward, up, and left from the middle of the truck.
+5. In the garage, buy the GPS under **GADGETS**.
+
+`Dir` turns the GPS, and `UpDir` tilts it with the dash. If the truck has no `StuffDashboard`, use another `<Socket>` with `InCockpit="true"`. An update of the truck's mod undoes the change.
+
 ## Keys
 
 | What | Keyboard |
@@ -119,7 +137,7 @@ Sell the GPS too before you switch the whole mod off in MODS: from the next star
 ## Known limits
 
 - Maps from mods have no minimap.
-- The GPS doesn't fit trucks from mods. With Needs the GPS off, they have the map in the corner.
+- Trucks from mods have no place for the GPS until you [add one](#trucks-from-mods). With Needs the GPS off, they have the map in the corner.
 - In the Jeep CJ7 Renegade, EarthRoamer LTi, Neo Falcon 2000 and Voron D-53233 you have to turn your head to see the GPS.
 
 ## Languages
