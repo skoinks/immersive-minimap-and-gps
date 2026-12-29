@@ -245,9 +245,9 @@ GPS가 있는 트럭에서만 미니맵을 표시합니다. GPS는 차고의 '�
 Turns on with the engine
 엔진과 함께 켜기
 
-[minimap 85]
-The GPS and the minimap have a black screen until you start the engine. When off, they work with the engine off too.
-엔진을 켤 때까지 GPS와 미니맵의 화면이 검게 표시됩니다. 끄면 엔진이 꺼져 있어도 작동합니다.
+[minimap 95]
+The minimap has a black screen until you start the engine, like the GPS in the cab. When off, the minimap works with the engine off too.
+운전석의 GPS처럼 엔진을 켤 때까지 미니맵의 화면이 검게 표시됩니다. 끄면 엔진이 꺼져 있어도 미니맵이 작동합니다.
 
 [minimap 5]
 View
@@ -461,9 +461,29 @@ How big the other players' names are on the minimap.
 Your route
 내 경로
 
-[minimap 54]
-Shows the waypoints you placed on the map and the way between them.
-지도에 표시한 경유지와 그 사이의 길을 표시합니다.
+[minimap 91]
+Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and again on it to remove it.
+GPS 목적지와 그곳까지의 길, 지도에 표시한 경유지를 표시합니다. 지도에서 P를 누르면 GPS 목적지를 놓고, 그 위에서 다시 누르면 없앱니다.
+
+[minimap 86]
+Roads first
+도로 우선
+
+[minimap 87]
+Shortest
+최단 거리
+
+[minimap 88]
+Straight line
+직선
+
+[minimap 89]
+Route type
+경로 방식
+
+[minimap 92]
+How the line to the GPS waypoint goes: mostly on roads, the shortest way a truck can drive, or straight. It only uses land you have found, and is straight from there on.
+GPS 목적지까지 선을 긋는 방식입니다. 주로 도로를 따라가거나, 트럭이 갈 수 있는 가장 짧은 길로 가거나, 직선으로 갑니다. 이미 발견한 땅만 지나며 그 다음부터는 직선입니다.
 
 [minimap 55]
 Tasks
@@ -521,6 +541,10 @@ Tunnels
 Shows the ways to other maps.
 다른 지도로 가는 길을 표시합니다.
 
+[minimap 94]
+GPS waypoint
+GPS 목적지
+
 [minimap 69]
 This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
 이 트럭에는 GPS가 없습니다. 차고의 '장비'에서 구매하거나 옵션에서 'GPS 필요'를 끄세요.
@@ -556,3 +580,7 @@ Minimap: zoom out
 [minimap 77]
 Minimap: reset zoom
 미니맵: 확대/축소 초기화
+
+[minimap 93]
+Set or remove the GPS waypoint (map)
+GPS 목적지 놓기 또는 없애기 (지도)

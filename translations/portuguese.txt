@@ -245,9 +245,9 @@ Mostra o minimapa só em veículos com o GPS, que a garagem vende em ACESSÓRIOS
 Turns on with the engine
 Liga com o motor
 
-[minimap 85]
-The GPS and the minimap have a black screen until you start the engine. When off, they work with the engine off too.
-O GPS e o minimapa ficam com a tela preta até você ligar o motor. Desativado: também funcionam com o motor desligado.
+[minimap 95]
+The minimap has a black screen until you start the engine, like the GPS in the cab. When off, the minimap works with the engine off too.
+O minimapa fica com a tela preta até você ligar o motor, como o GPS da cabine. Desativado: o minimapa também funciona com o motor desligado.
 
 [minimap 5]
 View
@@ -461,9 +461,29 @@ O tamanho dos nomes dos outros jogadores no minimapa.
 Your route
 Sua rota
 
-[minimap 54]
-Shows the waypoints you placed on the map and the way between them.
-Mostra os pontos que você marcou no mapa e o caminho entre eles.
+[minimap 91]
+Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and again on it to remove it.
+Mostra o ponto GPS com o caminho até ele e os pontos que você marcou no mapa. Aperte P no mapa para colocar o ponto GPS, e de novo sobre ele para tirar.
+
+[minimap 86]
+Roads first
+Estradas primeiro
+
+[minimap 87]
+Shortest
+Mais curta
+
+[minimap 88]
+Straight line
+Linha reta
+
+[minimap 89]
+Route type
+Trajeto
+
+[minimap 92]
+How the line to the GPS waypoint goes: mostly on roads, the shortest way a truck can drive, or straight. It only uses land you have found, and is straight from there on.
+Como a linha vai até o ponto GPS: principalmente por estradas, pelo caminho mais curto que um caminhão consegue fazer, ou reta. Só usa terreno que você já descobriu e segue reta a partir daí.
 
 [minimap 55]
 Tasks
@@ -521,6 +541,10 @@ Túneis
 Shows the ways to other maps.
 Mostra os caminhos para outros mapas.
 
+[minimap 94]
+GPS waypoint
+Ponto GPS
+
 [minimap 69]
 This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
 Este veículo não tem GPS. Compre um na garagem, em ACESSÓRIOS, ou desative Precisa do GPS nas opções.
@@ -556,3 +580,7 @@ Minimapa: afastar
 [minimap 77]
 Minimap: reset zoom
 Minimapa: redefinir zoom
+
+[minimap 93]
+Set or remove the GPS waypoint (map)
+Colocar ou tirar o ponto GPS (mapa)

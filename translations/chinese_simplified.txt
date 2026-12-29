@@ -245,9 +245,9 @@ Shows the minimap only on trucks with the GPS, which the garage sells under GADG
 Turns on with the engine
 随发动机开启
 
-[minimap 85]
-The GPS and the minimap have a black screen until you start the engine. When off, they work with the engine off too.
-启动发动机之前，GPS和小地图为黑屏。关闭后，发动机熄火时也能使用。
+[minimap 95]
+The minimap has a black screen until you start the engine, like the GPS in the cab. When off, the minimap works with the engine off too.
+启动发动机之前，小地图为黑屏，与驾驶室里的GPS一样。关闭后，发动机熄火时小地图也能使用。
 
 [minimap 5]
 View
@@ -461,9 +461,29 @@ How big the other players' names are on the minimap.
 Your route
 你的路线
 
-[minimap 54]
-Shows the waypoints you placed on the map and the way between them.
-显示你在地图上放置的路径点以及它们之间的路线。
+[minimap 91]
+Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and again on it to remove it.
+显示GPS目的地和前往它的路线，以及你在地图上放置的路径点。在地图上按P放置GPS目的地，在它上面再按一次即可移除。
+
+[minimap 86]
+Roads first
+道路优先
+
+[minimap 87]
+Shortest
+最短
+
+[minimap 88]
+Straight line
+直线
+
+[minimap 89]
+Route type
+路线方式
+
+[minimap 92]
+How the line to the GPS waypoint goes: mostly on roads, the shortest way a truck can drive, or straight. It only uses land you have found, and is straight from there on.
+通往GPS目的地的线怎么走：主要沿道路、走卡车能开的最短路线，或者直线。只经过你已发现的区域，再往前就是直线。
 
 [minimap 55]
 Tasks
@@ -521,6 +541,10 @@ Tunnels
 Shows the ways to other maps.
 显示通往其他地图的路。
 
+[minimap 94]
+GPS waypoint
+GPS目的地
+
 [minimap 69]
 This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
 这辆卡车没有GPS。请在车库的“小配件”中购买，或在选项中关闭“需要GPS”。
@@ -556,3 +580,7 @@ Minimap: zoom out
 [minimap 77]
 Minimap: reset zoom
 小地图：重置缩放
+
+[minimap 93]
+Set or remove the GPS waypoint (map)
+放置或移除GPS目的地（地图）

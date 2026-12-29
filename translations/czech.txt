@@ -245,9 +245,9 @@ Ukáže minimapu jen v autech s GPS, kterou garáž prodává v části DOPLŇKY
 Turns on with the engine
 Zapíná se s motorem
 
-[minimap 85]
-The GPS and the minimap have a black screen until you start the engine. When off, they work with the engine off too.
-GPS i minimapa mají černou obrazovku, dokud nenastartuješ motor. Vypnuto: fungují i s vypnutým motorem.
+[minimap 95]
+The minimap has a black screen until you start the engine, like the GPS in the cab. When off, the minimap works with the engine off too.
+Minimapa má černou obrazovku, dokud nenastartuješ motor, stejně jako GPS v kabině. Vypnuto: minimapa funguje i s vypnutým motorem.
 
 [minimap 5]
 View
@@ -461,9 +461,29 @@ Jak velká jsou na minimapě jména ostatních hráčů.
 Your route
 Tvoje trasa
 
-[minimap 54]
-Shows the waypoints you placed on the map and the way between them.
-Ukáže body, které máš na mapě, a cestu mezi nimi.
+[minimap 91]
+Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and again on it to remove it.
+Ukáže bod GPS s cestou k němu a body, které máš na mapě. Stiskni P na mapě a bod GPS se nastaví, na něm znovu a odstraní se.
+
+[minimap 86]
+Roads first
+Nejdřív silnice
+
+[minimap 87]
+Shortest
+Nejkratší
+
+[minimap 88]
+Straight line
+Přímá čára
+
+[minimap 89]
+Route type
+Vedení trasy
+
+[minimap 92]
+How the line to the GPS waypoint goes: mostly on roads, the shortest way a truck can drive, or straight. It only uses land you have found, and is straight from there on.
+Jak čára vede k bodu GPS: hlavně po silnicích, nejkratší cestou, kterou náklaďák projede, nebo rovně. Používá jen terén, který už máš objevený, a odtud vede rovně.
 
 [minimap 55]
 Tasks
@@ -521,6 +541,10 @@ Tunely
 Shows the ways to other maps.
 Ukáže cesty na jiné mapy.
 
+[minimap 94]
+GPS waypoint
+Bod GPS
+
 [minimap 69]
 This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
 Toto auto nemá GPS. Kup ji v garáži v části DOPLŇKY nebo vypni v možnostech Vyžaduje GPS.
@@ -556,3 +580,7 @@ Minimapa: oddálit
 [minimap 77]
 Minimap: reset zoom
 Minimapa: obnovit přiblížení
+
+[minimap 93]
+Set or remove the GPS waypoint (map)
+Nastavit nebo odstranit bod GPS (mapa)

@@ -8,6 +8,7 @@ A minimap for SnowRunner, in the corner of the screen and on a GPS in the cab. Y
 
 - The garage sells the GPS for the inside of the cab. It fits all 120 trucks in the game, and the map is on its screen.
 - In the outside view the map is in the corner of the screen.
+- Routes: set a GPS waypoint on the game's map and follow the way along the roads, on the GPS, the minimap and the game's map.
 - 3D or from above, with trees and buildings. It turns with your truck, or north stays up.
 - It uses the game's own map and its fog of war, so places you haven't found stay dark.
 - It shows trucks and trailers in their own shape and color, your route, the tracked task, garages, fuel, watchtowers, cargo and upgrades. Each can be turned off.
@@ -15,9 +16,23 @@ A minimap for SnowRunner, in the corner of the screen and on a GPS in the cab. Y
 
 ![The minimap in the outside view, zooming out and in](images/minimap_outside.gif)
 
-Your route is on the map:
+## Routes
 
-![Driving along route markers, which are on the minimap too](images/route_markers.gif)
+![Setting a GPS waypoint on the map, and the route to it on the GPS and the minimap](images/gps_route.gif)
+
+1. Open the game's map and point at the place you want to go to.
+2. Press **P**. The blue line is the way there.
+3. Press P somewhere else to move the waypoint, or on it to remove it. It also goes away when you get there.
+
+- The route follows roads and tracks, and knows about water, rocks and broken bridges. When you drive another way, it changes with you.
+- It only uses land you have found. From there on it's a dashed straight line.
+- **Route type** in MODS changes it to the shortest way or a straight line.
+- Each map has its own waypoint, and they are kept for each saved game. Your save isn't changed.
+- In a truck without the GPS the route is still on the game's map.
+
+The game's own waypoints are on the GPS and the minimap too, joined by straight lines.
+
+## The minimap
 
 The game's own panels are drawn over it:
 
@@ -69,8 +84,9 @@ For example, a bobblehead at `(3.145; 1.825; -0.05)` gives:
 | Zoom in | Page Up |
 | Zoom out | Page Down |
 | Reset the zoom | Insert |
+| Set or remove the GPS waypoint, on the map | P |
 
-You can change them in MODS, for a controller too.
+You can change them in MODS, for a controller too. On a controller the GPS waypoint is Menu + right stick click.
 
 ## Settings
 
@@ -88,7 +104,8 @@ They are under **MODS**, in the main menu or the in-game Settings. While you dri
 | Fog where you have been | Light | How dark the map is where you have been but no truck is now: Off, Light, Medium or Dark |
 | Trees and buildings | On | Shows trees, buildings, rocks and poles |
 | Minimap size | 100% | 50% to 150% |
-| Turns on with the engine | Off | On: the GPS and the minimap have a black screen until you start the engine |
+| Turns on with the engine | Off | On: the minimap has a black screen until you start the engine, like the GPS in the cab |
+| Route type | Roads first | The way to the GPS waypoint: Roads first, Shortest or Straight line |
 | Frame | Simple | Immersive: the case of the GPS. Simple: a thin border that takes less room |
 | Minimap X, Minimap Y | 1, 2 | Where the minimap is on the screen |
 | Your indicator | Truck | Your truck as an arrow or as a small model of it |
@@ -140,7 +157,8 @@ If you can't sell the GPS first, it should still be safe to remove the mod: the 
 
 ## Known limits
 
-- Maps from mods have no minimap.
+- Maps from mods have no minimap and no routes.
+- The route is the same for every truck. It doesn't know how much mud yours can take.
 - Trucks from mods have no place for the GPS until you [add one](#trucks-from-mods). With Needs the GPS off, they have the map in the corner.
 - In the Jeep CJ7 Renegade, EarthRoamer LTi, Neo Falcon 2000 and Voron D-53233 you have to turn your head to see the GPS.
 

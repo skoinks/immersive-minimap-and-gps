@@ -245,9 +245,9 @@ Zeigt die Minikarte nur in Trucks mit dem GPS, das die Werkstatt unter GADGETS v
 Turns on with the engine
 Geht mit dem Motor an
 
-[minimap 85]
-The GPS and the minimap have a black screen until you start the engine. When off, they work with the engine off too.
-GPS und Minikarte haben einen schwarzen Bildschirm, bis du den Motor startest. Aus: Sie laufen auch bei abgestelltem Motor.
+[minimap 95]
+The minimap has a black screen until you start the engine, like the GPS in the cab. When off, the minimap works with the engine off too.
+Die Minikarte hat einen schwarzen Bildschirm, bis du den Motor startest, wie das GPS in der Kabine. Aus: Die Minikarte läuft auch bei abgestelltem Motor.
 
 [minimap 5]
 View
@@ -461,9 +461,29 @@ Wie groß die Namen der anderen Spieler auf der Minikarte sind.
 Your route
 Deine Route
 
-[minimap 54]
-Shows the waypoints you placed on the map and the way between them.
-Zeigt die Wegpunkte, die du auf der Karte gesetzt hast, und den Weg dazwischen.
+[minimap 91]
+Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and again on it to remove it.
+Zeigt den GPS-Wegpunkt mit dem Weg dorthin und die Wegpunkte, die du auf der Karte gesetzt hast. Drücke P auf der Karte, um den GPS-Wegpunkt zu setzen, und noch einmal auf ihm, um ihn zu entfernen.
+
+[minimap 86]
+Roads first
+Straßen zuerst
+
+[minimap 87]
+Shortest
+Kürzeste
+
+[minimap 88]
+Straight line
+Gerade Linie
+
+[minimap 89]
+Route type
+Streckenführung
+
+[minimap 92]
+How the line to the GPS waypoint goes: mostly on roads, the shortest way a truck can drive, or straight. It only uses land you have found, and is straight from there on.
+Wie die Linie zum GPS-Wegpunkt verläuft: vor allem auf Straßen, auf dem kürzesten Weg, den ein Truck fahren kann, oder gerade. Sie nutzt nur Gelände, das du schon entdeckt hast, und ist ab dort gerade.
 
 [minimap 55]
 Tasks
@@ -521,6 +541,10 @@ Tunnel
 Shows the ways to other maps.
 Zeigt die Wege zu anderen Karten.
 
+[minimap 94]
+GPS waypoint
+GPS-Wegpunkt
+
 [minimap 69]
 This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
 Dieser Truck hat kein GPS. Kauf eins in der Werkstatt unter GADGETS oder schalte Braucht das GPS in den Optionen aus.
@@ -556,3 +580,7 @@ Minikarte: herauszoomen
 [minimap 77]
 Minimap: reset zoom
 Minikarte: Zoom zurücksetzen
+
+[minimap 93]
+Set or remove the GPS waypoint (map)
+GPS-Wegpunkt setzen oder entfernen (Karte)

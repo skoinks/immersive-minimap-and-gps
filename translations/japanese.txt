@@ -245,9 +245,9 @@ GPSを付けたトラックでのみミニマップを表示します。GPSは�
 Turns on with the engine
 エンジンと連動
 
-[minimap 85]
-The GPS and the minimap have a black screen until you start the engine. When off, they work with the engine off too.
-エンジンをかけるまで、GPSとミニマップの画面は真っ暗です。オフの場合は、エンジンが止まっていても表示します。
+[minimap 95]
+The minimap has a black screen until you start the engine, like the GPS in the cab. When off, the minimap works with the engine off too.
+エンジンをかけるまで、車内のGPSと同じようにミニマップの画面は真っ暗です。オフの場合は、エンジンが止まっていてもミニマップを表示します。
 
 [minimap 5]
 View
@@ -461,9 +461,29 @@ How big the other players' names are on the minimap.
 Your route
 自分のルート
 
-[minimap 54]
-Shows the waypoints you placed on the map and the way between them.
-マップに置いた目印と、その間の道のりを表示します。
+[minimap 91]
+Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and again on it to remove it.
+GPSの目的地とそこまでの道のり、マップに置いた目印を表示します。マップでPを押すとGPSの目的地を置き、その上でもう一度押すと消えます。
+
+[minimap 86]
+Roads first
+道路優先
+
+[minimap 87]
+Shortest
+最短
+
+[minimap 88]
+Straight line
+直線
+
+[minimap 89]
+Route type
+ルートの引き方
+
+[minimap 92]
+How the line to the GPS waypoint goes: mostly on roads, the shortest way a truck can drive, or straight. It only uses land you have found, and is straight from there on.
+GPSの目的地までの線の引き方です。主に道路を通る、トラックが走れる最短の道を通る、または直線。発見済みの土地だけを通り、その先は直線になります。
 
 [minimap 55]
 Tasks
@@ -521,6 +541,10 @@ Tunnels
 Shows the ways to other maps.
 ほかのマップへの道を表示します。
 
+[minimap 94]
+GPS waypoint
+GPSの目的地
+
 [minimap 69]
 This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
 このトラックにはGPSがありません。ガレージの「ガジェット」で購入するか、設定の「GPSが必要」をオフにしてください。
@@ -556,3 +580,7 @@ Minimap: zoom out
 [minimap 77]
 Minimap: reset zoom
 ミニマップ：ズームをリセット
+
+[minimap 93]
+Set or remove the GPS waypoint (map)
+GPSの目的地を置く・消す（マップ）
