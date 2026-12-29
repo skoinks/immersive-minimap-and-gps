@@ -66,7 +66,10 @@ The GPS fits all of the game's trucks. A truck from a mod needs a place for it i
 3. Copy its whole block, from `<AddonSockets>` to `</AddonSockets>`, and paste it right below.
 4. In the copy, change `Names` to `SrGadget` and `Dir` to `(0.57; 0; 0.82)`. Add `Dir` if there's none, and leave `ParentFrame` as it is.
 5. Set `Offset`. The bobblehead's numbers are already a spot on the dash, so start from them and change the last one a little, or the two stand in each other. The numbers are metres: forward, up, and left from the middle of the truck.
-6. In the garage, buy the GPS under **GADGETS**.
+6. Add a camera for the garage, or it stays outside the truck when you pick the GPS. Paste the `CameraPos` line below right above `</CustomizationCameras>`. With `Offset="(A; B; C)"`, its numbers are:
+   - `Position`: `(A - 0.55; B + 0.35; -C - 0.4)`
+   - `InterestPosition`: `(A + 22.35; B - 9.05; 16.5 - C)`
+7. In the garage, buy the GPS under **GADGETS**.
 
 For example, a bobblehead at `(3.145; 1.825; -0.05)` gives:
 
@@ -74,6 +77,12 @@ For example, a bobblehead at `(3.145; 1.825; -0.05)` gives:
 <AddonSockets>
   <Socket InCockpit="true" Names="SrGadget" Offset="(3.145; 1.825; 0.2)" Dir="(0.57; 0; 0.82)" UpDir="(0.25; 1; 0.085)" ParentFrame="BoneCabin_cdt" />
 </AddonSockets>
+```
+
+And its camera:
+
+```xml
+<CameraPos Name="sr_gps" Interior="true" FOV="32.0" InterestPosition="(25.495; -7.225; 16.3)" Position="(2.595; 2.175; -0.6)" />
 ```
 
 `Dir` turns the GPS, and `UpDir` tilts it with the dash. If the truck has no `StuffDashboard`, go by another `<Socket>` with `InCockpit="true"`. An update of the truck's mod undoes the change.
