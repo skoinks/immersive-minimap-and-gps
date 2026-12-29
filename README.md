@@ -133,7 +133,7 @@ Co-op is untested. With GPS in the garage on, everyone in the game needs this mo
 
 ## Requirements
 
-- SnowRunner on PC, Steam or Epic, the current version. With another version the mod stays off and says so.
+- SnowRunner on PC, Steam or Epic, the current version. With another version the mod stays off and says so. The Microsoft Store version (Xbox app, Game Pass) is not supported.
 - [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader), 64-bit, as `dinput8.dll` in `SnowRunner\Sources\Bin`.
 
 Sideloader, the mod loader, is included.
