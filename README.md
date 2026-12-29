@@ -30,6 +30,8 @@ A minimap for SnowRunner, in the corner of the screen and on a GPS in the cab. Y
 - Each map has its own waypoint, and they are kept for each saved game. Your save isn't changed.
 - In a truck without the GPS the route is still on the game's map.
 
+![A route from the garage to the fuel station on the game's map](images/gps_route_map.jpg)
+
 The game's own waypoints are on the GPS and the minimap too, joined by straight lines.
 
 ## The minimap
