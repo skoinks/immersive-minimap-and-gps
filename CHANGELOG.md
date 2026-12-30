@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.2
+
+- Fixed: on 21:9 screens a new waypoint was beside the mouse, not under it.
+- Fixed: the GPS stopped working with some skins from mods. Thanks to Kodilho for the report.
+- Trucks and trailers have a small shadow on the GPS, so they stand out from the map.
+- MODS has a tab for each kind of mod instead of one long list, with each mod's keys under its options.
+- The newest loader (Sideloader 1.30).
+
 ## 1.1.1
 
 - Trucks from mods don't need a camera of their own for the GPS in the garage any more. They use the bobblehead's.
