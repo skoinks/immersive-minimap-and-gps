@@ -173,6 +173,34 @@ terminé
 cancel
 annuler
 
+[core 74]
+Smoke
+Fumée
+
+[core 75]
+Picture
+Image
+
+[core 76]
+Truck effects
+Effets sur les camions
+
+[core 77]
+Windshield
+Pare-brise
+
+[core 78]
+Time
+Heure
+
+[core 79]
+Ground
+Sol
+
+[core 80]
+Testing
+Tests
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Next Gen Gameplay s'en charge tant que sa compatibilité est activée.
@@ -240,6 +268,18 @@ Needs Finer rain and snow on.
 [core 54]
 Only used with Weather on As the map has it.
 Ne sert que si « Météo » est sur « Celle de la carte ».
+
+[core 71]
+Needs Free mouse in the cab on.
+« Souris libre en cabine » doit être activé.
+
+[core 72]
+Needs Free mouse outside on.
+« Souris libre en vue extérieure » doit être activé.
+
+[core 73]
+Needs Center the cab view on.
+« Recentrer la vue en cabine » doit être activé.
 
 [core 56]
 Only used while your truck is shown as an arrow.
@@ -493,9 +533,9 @@ La taille des noms des autres joueurs sur la minicarte.
 Your route
 Votre itinéraire
 
-[minimap 91]
-Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and again on it to remove it.
-Affiche le point GPS avec le trajet pour y aller, et les points que vous avez placés sur la carte. Appuyez sur P sur la carte pour placer le point GPS, et de nouveau dessus pour l'enlever.
+[minimap 96]
+Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and O to add midway points the way goes through. The same key on a point removes it.
+Affiche le point GPS avec le trajet pour y aller, et les points que vous avez placés sur la carte. Appuyez sur P sur la carte pour placer le point GPS, et sur O pour ajouter des étapes par lesquelles passe le trajet. La même touche sur un point l'enlève.
 
 [minimap 86]
 Roads first
@@ -516,6 +556,14 @@ Trajet
 [minimap 92]
 How the line to the GPS waypoint goes: mostly on roads, the shortest way a truck can drive, or straight. It only uses land you have found, and is straight from there on.
 Comment la ligne rejoint le point GPS : surtout par les routes, par le chemin le plus court praticable en camion, ou tout droit. Elle n'utilise que le terrain déjà découvert et continue tout droit au-delà.
+
+[minimap 97]
+Route color
+Couleur de l'itinéraire
+
+[minimap 98]
+The color of the way to the GPS waypoint, on the minimap and on the map.
+La couleur du trajet vers le point GPS, sur la mini-carte et sur la carte.
 
 [minimap 55]
 Tasks
@@ -577,6 +625,10 @@ Affiche les passages vers d'autres cartes.
 GPS waypoint
 Point GPS
 
+[minimap 99]
+GPS midway point
+Étape GPS
+
 [minimap 69]
 This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
 Ce camion n'a pas de GPS. Achetez-en un au garage sous GADGETS, ou désactivez Nécessite le GPS dans les options.
@@ -616,3 +668,7 @@ Minicarte : réinitialiser le zoom
 [minimap 93]
 Set or remove the GPS waypoint (map)
 Placer ou enlever le point GPS (carte)
+
+[minimap 100]
+Add or remove a GPS midway point (map)
+Ajouter ou enlever une étape GPS (carte)

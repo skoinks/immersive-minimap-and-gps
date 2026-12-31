@@ -173,6 +173,34 @@ done
 cancel
 취소
 
+[core 74]
+Smoke
+연기
+
+[core 75]
+Picture
+화면
+
+[core 76]
+Truck effects
+트럭 효과
+
+[core 77]
+Windshield
+앞유리
+
+[core 78]
+Time
+시간
+
+[core 79]
+Ground
+땅
+
+[core 80]
+Testing
+테스트
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 지원이 켜져 있는 동안에는 Next Gen Gameplay가 이 기능을 맡습니다.
@@ -240,6 +268,18 @@ Needs Finer rain and snow on.
 [core 54]
 Only used with Weather on As the map has it.
 '날씨'가 '맵 그대로'일 때만 사용됩니다.
+
+[core 71]
+Needs Free mouse in the cab on.
+'운전석 시점 자유 마우스'를 켜야 합니다.
+
+[core 72]
+Needs Free mouse outside on.
+'외부 시점 자유 마우스'를 켜야 합니다.
+
+[core 73]
+Needs Center the cab view on.
+'운전석 시점 정면 복귀'를 켜야 합니다.
 
 [core 56]
 Only used while your truck is shown as an arrow.
@@ -493,9 +533,9 @@ How big the other players' names are on the minimap.
 Your route
 내 경로
 
-[minimap 91]
-Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and again on it to remove it.
-GPS 목적지와 그곳까지의 길, 지도에 표시한 경유지를 표시합니다. 지도에서 P를 누르면 GPS 목적지를 놓고, 그 위에서 다시 누르면 없앱니다.
+[minimap 96]
+Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and O to add midway points the way goes through. The same key on a point removes it.
+GPS 목적지와 그곳까지의 길, 지도에 표시한 지점을 표시합니다. 지도에서 P를 누르면 GPS 목적지를 놓고, O를 누르면 길이 지나갈 경유지를 추가합니다. 지점 위에서 같은 키를 누르면 없앱니다.
 
 [minimap 86]
 Roads first
@@ -516,6 +556,14 @@ Route type
 [minimap 92]
 How the line to the GPS waypoint goes: mostly on roads, the shortest way a truck can drive, or straight. It only uses land you have found, and is straight from there on.
 GPS 목적지까지 선을 긋는 방식입니다. 주로 도로를 따라가거나, 트럭이 갈 수 있는 가장 짧은 길로 가거나, 직선으로 갑니다. 이미 발견한 땅만 지나며 그 다음부터는 직선입니다.
+
+[minimap 97]
+Route color
+경로 색상
+
+[minimap 98]
+The color of the way to the GPS waypoint, on the minimap and on the map.
+GPS 목적지까지 가는 길의 색상입니다. 미니맵과 지도에 적용됩니다.
 
 [minimap 55]
 Tasks
@@ -577,6 +625,10 @@ Shows the ways to other maps.
 GPS waypoint
 GPS 목적지
 
+[minimap 99]
+GPS midway point
+GPS 경유지
+
 [minimap 69]
 This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
 이 트럭에는 GPS가 없습니다. 차고의 '장비'에서 구매하거나 옵션에서 'GPS 필요'를 끄세요.
@@ -616,3 +668,7 @@ Minimap: reset zoom
 [minimap 93]
 Set or remove the GPS waypoint (map)
 GPS 목적지 놓기 또는 없애기 (지도)
+
+[minimap 100]
+Add or remove a GPS midway point (map)
+GPS 경유지 추가 또는 없애기 (지도)

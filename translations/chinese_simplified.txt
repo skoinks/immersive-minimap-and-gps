@@ -173,6 +173,34 @@ done
 cancel
 取消
 
+[core 74]
+Smoke
+烟雾
+
+[core 75]
+Picture
+画面
+
+[core 76]
+Truck effects
+卡车效果
+
+[core 77]
+Windshield
+挡风玻璃
+
+[core 78]
+Time
+时间
+
+[core 79]
+Ground
+地面
+
+[core 80]
+Testing
+测试
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 支持开启时，由Next Gen Gameplay负责此功能。
@@ -240,6 +268,18 @@ Needs Finer rain and snow on.
 [core 54]
 Only used with Weather on As the map has it.
 仅在“天气”设为“按地图原样”时使用。
+
+[core 71]
+Needs Free mouse in the cab on.
+需要开启“驾驶室内自由鼠标”。
+
+[core 72]
+Needs Free mouse outside on.
+需要开启“车外自由鼠标”。
+
+[core 73]
+Needs Center the cab view on.
+需要开启“驾驶室视角回正”。
 
 [core 56]
 Only used while your truck is shown as an arrow.
@@ -493,9 +533,9 @@ How big the other players' names are on the minimap.
 Your route
 你的路线
 
-[minimap 91]
-Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and again on it to remove it.
-显示GPS目的地和前往它的路线，以及你在地图上放置的路径点。在地图上按P放置GPS目的地，在它上面再按一次即可移除。
+[minimap 96]
+Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and O to add midway points the way goes through. The same key on a point removes it.
+显示GPS目的地和前往它的路线，以及你在地图上放置的路径点。在地图上按P放置GPS目的地，按O添加路线要经过的途经点。在某个点上再按同一个键即可移除。
 
 [minimap 86]
 Roads first
@@ -516,6 +556,14 @@ Route type
 [minimap 92]
 How the line to the GPS waypoint goes: mostly on roads, the shortest way a truck can drive, or straight. It only uses land you have found, and is straight from there on.
 通往GPS目的地的线怎么走：主要沿道路、走卡车能开的最短路线，或者直线。只经过你已发现的区域，再往前就是直线。
+
+[minimap 97]
+Route color
+路线颜色
+
+[minimap 98]
+The color of the way to the GPS waypoint, on the minimap and on the map.
+通往GPS目的地的路线颜色，用于小地图和地图。
 
 [minimap 55]
 Tasks
@@ -577,6 +625,10 @@ Shows the ways to other maps.
 GPS waypoint
 GPS目的地
 
+[minimap 99]
+GPS midway point
+GPS途经点
+
 [minimap 69]
 This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
 这辆卡车没有GPS。请在车库的“小配件”中购买，或在选项中关闭“需要GPS”。
@@ -616,3 +668,7 @@ Minimap: reset zoom
 [minimap 93]
 Set or remove the GPS waypoint (map)
 放置或移除GPS目的地（地图）
+
+[minimap 100]
+Add or remove a GPS midway point (map)
+添加或移除GPS途经点（地图）

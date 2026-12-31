@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2
+
+- **Midway points.** Press O on the game's map (Menu + right stick click on a controller) to add points the route goes through. O on one removes it.
+- New option Route color, seven colors.
+- Corrected in the readme: the GPS waypoint on a controller is Menu + B.
+- The newest loader (Sideloader 1.31).
+
 ## 1.1.2
 
 - Fixed: on 21:9 screens a new waypoint was beside the mouse, not under it.

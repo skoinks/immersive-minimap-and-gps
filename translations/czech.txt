@@ -173,6 +173,34 @@ hotovo
 cancel
 zrušit
 
+[core 74]
+Smoke
+Kouř
+
+[core 75]
+Picture
+Obraz
+
+[core 76]
+Truck effects
+Efekty na autech
+
+[core 77]
+Windshield
+Čelní sklo
+
+[core 78]
+Time
+Čas
+
+[core 79]
+Ground
+Terén
+
+[core 80]
+Testing
+Testování
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 Tohle dělá Next Gen Gameplay, když je jeho podpora zapnutá.
@@ -240,6 +268,18 @@ Vyžaduje volbu „Jemnější déšť a sníh“.
 [core 54]
 Only used with Weather on As the map has it.
 Používá se jen s volbou „Počasí“ nastavenou na „Podle mapy“.
+
+[core 71]
+Needs Free mouse in the cab on.
+Vyžaduje volbu „Volná myš v kabině“.
+
+[core 72]
+Needs Free mouse outside on.
+Vyžaduje volbu „Volná myš venku“.
+
+[core 73]
+Needs Center the cab view on.
+Vyžaduje volbu „Vystředit pohled z kabiny“.
 
 [core 56]
 Only used while your truck is shown as an arrow.
@@ -493,9 +533,9 @@ Jak velká jsou na minimapě jména ostatních hráčů.
 Your route
 Tvoje trasa
 
-[minimap 91]
-Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and again on it to remove it.
-Ukáže bod GPS s cestou k němu a body, které máš na mapě. Stiskni P na mapě a bod GPS se nastaví, na něm znovu a odstraní se.
+[minimap 96]
+Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and O to add midway points the way goes through. The same key on a point removes it.
+Ukáže bod GPS s cestou k němu a body, které máš na mapě. Stiskni P na mapě a bod GPS se nastaví, klávesou O přidáš průjezdní body, přes které cesta vede. Stejná klávesa na bodu ho odstraní.
 
 [minimap 86]
 Roads first
@@ -516,6 +556,14 @@ Vedení trasy
 [minimap 92]
 How the line to the GPS waypoint goes: mostly on roads, the shortest way a truck can drive, or straight. It only uses land you have found, and is straight from there on.
 Jak čára vede k bodu GPS: hlavně po silnicích, nejkratší cestou, kterou náklaďák projede, nebo rovně. Používá jen terén, který už máš objevený, a odtud vede rovně.
+
+[minimap 97]
+Route color
+Barva trasy
+
+[minimap 98]
+The color of the way to the GPS waypoint, on the minimap and on the map.
+Barva cesty k bodu GPS na minimapě i na mapě.
 
 [minimap 55]
 Tasks
@@ -577,6 +625,10 @@ Ukáže cesty na jiné mapy.
 GPS waypoint
 Bod GPS
 
+[minimap 99]
+GPS midway point
+Průjezdní bod GPS
+
 [minimap 69]
 This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
 Toto auto nemá GPS. Kup ji v garáži v části DOPLŇKY nebo vypni v možnostech Vyžaduje GPS.
@@ -616,3 +668,7 @@ Minimapa: obnovit přiblížení
 [minimap 93]
 Set or remove the GPS waypoint (map)
 Nastavit nebo odstranit bod GPS (mapa)
+
+[minimap 100]
+Add or remove a GPS midway point (map)
+Přidat nebo odstranit průjezdní bod GPS (mapa)

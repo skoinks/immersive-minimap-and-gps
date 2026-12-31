@@ -173,6 +173,34 @@ done
 cancel
 キャンセル
 
+[core 74]
+Smoke
+煙
+
+[core 75]
+Picture
+画面
+
+[core 76]
+Truck effects
+トラックのエフェクト
+
+[core 77]
+Windshield
+フロントガラス
+
+[core 78]
+Time
+時間
+
+[core 79]
+Ground
+地面
+
+[core 80]
+Testing
+テスト
+
 [core 34]
 Next Gen Gameplay does this while its support is on.
 対応がオンの間は、Next Gen Gameplayがこれを行います。
@@ -240,6 +268,18 @@ Needs Finer rain and snow on.
 [core 54]
 Only used with Weather on As the map has it.
 「天気」が「マップのまま」のときだけ使われます。
+
+[core 71]
+Needs Free mouse in the cab on.
+「車内視点のフリーマウス」をオンにする必要があります。
+
+[core 72]
+Needs Free mouse outside on.
+「車外視点のフリーマウス」をオンにする必要があります。
+
+[core 73]
+Needs Center the cab view on.
+「車内視点を正面に戻す」をオンにする必要があります。
 
 [core 56]
 Only used while your truck is shown as an arrow.
@@ -493,9 +533,9 @@ How big the other players' names are on the minimap.
 Your route
 自分のルート
 
-[minimap 91]
-Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and again on it to remove it.
-GPSの目的地とそこまでの道のり、マップに置いた目印を表示します。マップでPを押すとGPSの目的地を置き、その上でもう一度押すと消えます。
+[minimap 96]
+Shows the GPS waypoint with the way to it, and the waypoints you placed on the map. Press P on the map to set the GPS waypoint, and O to add midway points the way goes through. The same key on a point removes it.
+GPSの目的地とそこまでの道のり、マップに置いた目印を表示します。マップでPを押すとGPSの目的地を置き、Oを押すと道のりが通る経由地を追加します。地点の上で同じキーを押すと消えます。
 
 [minimap 86]
 Roads first
@@ -516,6 +556,14 @@ Route type
 [minimap 92]
 How the line to the GPS waypoint goes: mostly on roads, the shortest way a truck can drive, or straight. It only uses land you have found, and is straight from there on.
 GPSの目的地までの線の引き方です。主に道路を通る、トラックが走れる最短の道を通る、または直線。発見済みの土地だけを通り、その先は直線になります。
+
+[minimap 97]
+Route color
+ルートの色
+
+[minimap 98]
+The color of the way to the GPS waypoint, on the minimap and on the map.
+GPSの目的地までの道のりの色です。ミニマップとマップの両方に使われます。
 
 [minimap 55]
 Tasks
@@ -577,6 +625,10 @@ Shows the ways to other maps.
 GPS waypoint
 GPSの目的地
 
+[minimap 99]
+GPS midway point
+GPSの経由地
+
 [minimap 69]
 This truck has no GPS. Buy one in the garage under GADGETS, or turn off Needs the GPS in the options.
 このトラックにはGPSがありません。ガレージの「ガジェット」で購入するか、設定の「GPSが必要」をオフにしてください。
@@ -616,3 +668,7 @@ Minimap: reset zoom
 [minimap 93]
 Set or remove the GPS waypoint (map)
 GPSの目的地を置く・消す（マップ）
+
+[minimap 100]
+Add or remove a GPS midway point (map)
+GPSの経由地を追加・消す（マップ）

@@ -26,6 +26,7 @@ A minimap for SnowRunner, in the corner of the screen and on a GPS in the cab. Y
 
 - The route follows roads and tracks, and knows about water, rocks and broken bridges. When you drive another way, it changes with you.
 - It only uses land you have found. From there on it's a dashed straight line.
+- To go a certain way, press **O** on the map to add midway points. The route goes through them in order. O on one removes it.
 - **Route type** in MODS changes it to the shortest way or a straight line.
 - Each map has its own waypoint, and they are kept for each saved game. Your save isn't changed.
 - In a truck without the GPS the route is still on the game's map.
@@ -96,8 +97,9 @@ And its camera, if you want one:
 | Zoom out | Page Down |
 | Reset the zoom | Insert |
 | Set or remove the GPS waypoint, on the map | P |
+| Add or remove a midway point, on the map | O |
 
-You can change them in MODS, for a controller too. On a controller the GPS waypoint is Menu + right stick click.
+You can change them in MODS, for a controller too. On a controller the GPS waypoint is Menu + B, and a midway point is Menu + right stick click.
 
 ## Settings
 
@@ -117,6 +119,7 @@ They are under **MODS**, in the main menu or the in-game Settings. While you dri
 | Minimap size | 100% | 50% to 150% |
 | Turns on with the engine | Off | On: the minimap has a black screen until you start the engine, like the GPS in the cab |
 | Route type | Roads first | The way to the GPS waypoint: Roads first, Shortest or Straight line |
+| Route color | Blue | The color of the way, on the map, the GPS and the minimap |
 | Frame | Simple | Immersive: the case of the GPS. Simple: a thin border that takes less room |
 | Minimap X, Minimap Y | 1, 2 | Where the minimap is on the screen |
 | Your indicator | Truck | Your truck as an arrow or as a small model of it |
@@ -192,10 +195,12 @@ Report problems in Issues and attach `srloader.log` and `sr_minimap.log` from `D
 
 ## My other mods
 
-- [Gauges Overhaul](https://github.com/skoinks/exterior-gauges): the truck's own dials in the outside view
-- [Weather Effects Overhaul](https://github.com/skoinks/weather-effects-overhaul): working wipers, and weather that changes by itself
 - [Gearbox Overhaul](https://github.com/skoinks/gearbox-overhaul): real gear shifters
 - [Overdue Maintenance](https://github.com/skoinks/overdue-maintenance): QoL and bugfix pack for SnowRunner
+- [Gauges Overhaul](https://github.com/skoinks/exterior-gauges): the truck's own dials in the outside view
+- [Weather and Effects Overhaul](https://github.com/skoinks/weather-effects-overhaul): weather, wipers, smoke, mud and headlights
+- [Paint Shop Overhaul](https://github.com/skoinks/paint-shop-overhaul): paint for addons, rims and trailers
+- [Seat and Mirror Adjustment](https://github.com/skoinks/seat-and-mirror-adjustment): move the driver's seat and turn the mirrors
 - [Tank Tracks](https://github.com/skoinks/tank-tracks): tracked vehicles
 - [Sideloader](https://github.com/skoinks/sideloader): the mod loader, included in the zip
 
