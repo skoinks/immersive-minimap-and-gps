@@ -2,6 +2,8 @@
 
 ![Immersive Minimap and GPS](images/banner.png)
 
+**Discord: [Skoinks's Tech Emporium](https://discord.gg/5sax6hjRY)**
+
 A minimap for SnowRunner, in the corner of the screen and on a GPS in the cab. Your game files are not changed.
 
 ![Driving a Scout 800 with the GPS on the dash](images/gps_in_the_cab.gif)
